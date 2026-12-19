@@ -1,0 +1,1269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Royal Tulip Kathmandu · Gwarko, Lalitpur</title>
+<meta name="description" content="Royal Tulip Kathmandu: Nepal's largest hotel, with 308 rooms and suites, Kathmandu's largest convention centre, Lalitpur Café, Alpine Lounge, spa and heated pool. 1 km from Patan Durbar Square.">
+<meta name="theme-color" content="#1c0f22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:block;src:url(fonts/cormorant.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:block;src:url(fonts/cormorant-italic.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:100 900;font-display:block;src:url(fonts/jost.woff2) format('woff2')}
+</style>
+<style>
+:root{
+  --night:#1c0f22; --plum:#2e1736; --plum2:#43234d; --gold:#c8a35a; --gold2:#e8d3a2;
+  --mist:#f1ecf2; --paper:#faf8fb; --ink:#241a28; --muted:#6f6475; --line:#dcd2de;
+  --ok:#3f7a5a; --warn:#b5702c; --bad:#a3423a; --water:#5f9aa6;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --r-sm:6px; --r-md:14px; --r-lg:28px;
+  --shadow:0 18px 50px -22px rgba(28,15,34,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+img.broken{opacity:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,5vw,3.6rem)}
+h3{font-size:clamp(1.5rem,3vw,2rem)}
+p{max-width:62ch}
+.lede{font-size:1.1rem;color:var(--muted);margin-top:14px}
+section{padding:100px 0;position:relative}
+.dark{background:var(--night);color:var(--mist)}
+.dark .lede{color:#b9aebd}
+.tint{background:var(--mist)}
+.ph{background:linear-gradient(135deg,var(--plum),var(--plum2));overflow:hidden;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover}
+
+/* concept ribbon */
+.concept{background:var(--gold);color:var(--night);font-size:.84rem;padding:7px 44px 7px 14px;position:relative;z-index:60;text-align:center}
+.concept button{text-decoration:underline;font-weight:500;margin-left:8px}
+.concept .x{position:absolute;right:10px;top:50%;transform:translateY(-50%);text-decoration:none;font-size:1.1rem;margin:0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:500;letter-spacing:.02em;transition:transform .2s,background .2s,color .2s,box-shadow .2s;text-decoration:none}
+.btn-gold{background:var(--gold);color:var(--night)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-1px);box-shadow:0 10px 30px -10px rgba(200,163,90,.7)}
+.btn-line{border:1px solid currentColor}
+.btn-line:hover{background:rgba(200,163,90,.12)}
+.btn-dark{background:var(--plum);color:var(--mist)}
+.btn-dark:hover{background:var(--plum2)}
+.btn-sm{padding:8px 16px;font-size:.9rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.link{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+
+/* loader */
+#loader{position:fixed;inset:0;background:var(--night);z-index:100;display:grid;place-items:center;transition:opacity .8s,visibility .8s}
+#loader.done{opacity:0;visibility:hidden}
+#loader svg path{fill:none;stroke:var(--gold);stroke-width:1.4;stroke-dasharray:220;stroke-dashoffset:220;animation:draw 1.6s ease forwards}
+#loader .lt{font-family:var(--serif);color:var(--gold2);font-size:1.4rem;letter-spacing:.3em;margin-top:18px;opacity:0;animation:fadein .8s .9s forwards;text-align:center}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+
+/* header */
+header.nav{position:sticky;top:0;z-index:50;transition:background .35s,box-shadow .35s}
+header.nav .bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+header.nav.solid{background:rgba(28,15,34,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(200,163,90,.25)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--mist)}
+.brand .w{font-family:var(--serif);font-size:1.35rem;line-height:1;letter-spacing:.04em}
+.brand small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.32em;color:var(--gold2);margin-top:3px}
+.brand .logo{height:80px;width:auto;margin:-16px -14px -16px -22px}
+.brand .kt{font-size:.66rem;letter-spacing:.34em;color:var(--gold2);border-left:1px solid rgba(232,211,162,.45);padding:4px 0 4px 12px}
+.brand .wfb{font-family:var(--serif);font-size:1.35rem;letter-spacing:.06em;color:var(--gold2)}
+#loader img{width:220px;opacity:0;animation:lg 1.4s .1s ease forwards}
+#loader .bar{height:1px;background:var(--gold);width:0;margin:6px auto 0;animation:lw 1.2s .5s ease forwards}
+@keyframes lg{from{opacity:0;transform:translateY(10px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes lw{to{width:160px}}
+.menu{display:flex;gap:20px;list-style:none}
+.menu a{color:var(--mist);text-decoration:none;font-size:.95rem;opacity:.88;position:relative}
+.menu a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--gold);transition:width .3s}
+.menu a:hover{opacity:1}.menu a:hover::after{width:100%}
+.tools{display:flex;align-items:center;gap:10px}
+.pill-select{background:transparent;border:1px solid rgba(232,211,162,.4);color:var(--mist);border-radius:999px;padding:6px 10px;font-size:.85rem}
+.pill-select option{color:var(--ink)}
+.burger{display:none;width:42px;height:42px;border-radius:50%;border:1px solid rgba(232,211,162,.4);color:var(--mist)}
+.burger span{display:block;width:18px;height:1.5px;background:currentColor;margin:4px auto}
+@media (max-width:1060px){
+  .menu{position:fixed;inset:0 0 0 auto;width:min(84vw,360px);background:var(--night);flex-direction:column;padding:110px 32px;gap:22px;transform:translateX(100%);transition:transform .45s cubic-bezier(.7,0,.2,1)}
+  .menu.open{transform:none}
+  .menu a{font-family:var(--serif);font-size:1.7rem}
+  .burger{display:block;position:relative;z-index:2}
+  .tools .hide-m{display:none}
+}
+
+/* hero */
+.hero{position:relative;min-height:100svh;margin-top:-72px;background:linear-gradient(180deg,#160a1b,#2e1736 50%,#6b3a4f);color:var(--mist);overflow:hidden;display:flex;align-items:flex-end}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.slide.on img{animation:kb 9s linear forwards}
+@keyframes kb{from{transform:scale(1.12) translate(1%,1%)}to{transform:scale(1.0) translate(0,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(28,15,34,.82) 0%,rgba(28,15,34,.5) 40%,rgba(28,15,34,0) 72%),linear-gradient(180deg,rgba(28,15,34,.7) 0%,rgba(28,15,34,.1) 28%,rgba(28,15,34,.2) 55%,rgba(28,15,34,.95) 100%)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.ridge{position:absolute;left:0;right:0;bottom:-2px;z-index:2;height:90px;width:100%}
+.hero .copy{position:relative;z-index:3;padding-bottom:150px;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.hero h1{font-size:clamp(2.8rem,8vw,6.4rem);font-weight:400;line-height:.98;max-width:13ch;text-shadow:0 2px 30px rgba(28,15,34,.5)}
+.hero h1 .ch{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.hero h1.go .ch{opacity:1;transform:none}
+.hero .sub{font-size:1.12rem;max-width:46ch;margin-top:20px;color:#efe6ef;opacity:0;transition:opacity 1s 1.2s;text-shadow:0 1px 16px rgba(28,15,34,.8)}
+.hero.ready .sub{opacity:1}
+.slidenav{display:flex;flex-direction:column;gap:8px;align-items:flex-end;opacity:0;transition:opacity 1s 1.6s}
+.hero.ready .slidenav{opacity:1}
+.slidenav .cap{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--gold2);min-height:1.4em}
+.dots{display:flex;gap:8px}
+.dots button{width:34px;height:3px;background:rgba(241,236,242,.35);border-radius:3px;position:relative;overflow:hidden}
+.dots button.on::after{content:"";position:absolute;inset:0;background:var(--gold);animation:fill 6.5s linear forwards}
+@keyframes fill{from{transform:translateX(-100%)}to{transform:none}}
+
+/* booking bar */
+.bookbar{position:relative;z-index:5;margin-top:-96px}
+.bookbar form{background:var(--paper);border-radius:var(--r-lg);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr) auto;gap:4px;padding:10px}
+.bb-f{padding:10px 16px;border-radius:var(--r-md);transition:background .2s;display:flex;flex-direction:column;justify-content:center}
+.bb-f:hover{background:var(--mist)}
+.bb-f label{font-size:.75rem;color:var(--muted)}
+.bb-f input,.bb-f select{border:0;background:transparent;font-size:1rem;width:100%;padding:2px 0}
+.bookbar .btn{border-radius:var(--r-md);padding:0 30px}
+.bb-note{font-size:.84rem;color:var(--muted);margin:10px 8px 0;display:flex;gap:18px;flex-wrap:wrap;max-width:none}
+.bb-note span::before{content:"✓ ";color:var(--gold)}
+@media (max-width:820px){.bookbar form{grid-template-columns:1fr 1fr}.bookbar .btn{grid-column:1/-1;padding:15px}}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;padding:70px 0 20px}
+.fact .n{font-family:var(--serif);font-size:clamp(2.4rem,5vw,3.4rem);color:var(--plum);line-height:1}
+.fact .t{color:var(--muted);font-size:.95rem;margin-top:6px}
+@media (max-width:820px){.facts{grid-template-columns:repeat(2,1fr)}.fact:last-child{grid-column:1/-1}}
+
+/* story */
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.arch{position:relative}
+.arch .ph{aspect-ratio:4/5;border-radius:240px 240px var(--r-md) var(--r-md)}
+.arch .small{position:absolute;width:44%;aspect-ratio:1;left:-12%;bottom:-8%;border-radius:var(--r-md);border:6px solid var(--paper);box-shadow:var(--shadow)}
+@media (max-width:860px){.story{grid-template-columns:1fr}.arch{max-width:420px;margin:0 auto 30px;width:88%}.arch .small{left:-6%}}
+
+/* rooms */
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.room-strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(290px,380px);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 24px;margin:0 -20px;scrollbar-width:thin}
+.room{scroll-snap-align:start;background:var(--paper);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.room:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.room .ph{aspect-ratio:4/3;cursor:zoom-in}
+.room .ph img{position:absolute;inset:0;opacity:0;transition:opacity .6s,transform 1.2s}
+.room .ph img.on{opacity:1}
+.room:hover .ph img.on{transform:scale(1.04)}
+.room .tag{position:absolute;top:14px;left:14px;background:rgba(28,15,34,.78);color:var(--gold2);font-size:.78rem;padding:4px 10px;border-radius:999px;z-index:2}
+.room .mdots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px;z-index:2}
+.room .mdots button{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5)}
+.room .mdots button.on{background:#fff}
+.room .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.room .meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.price{font-family:var(--serif);font-size:1.6rem;color:var(--plum);white-space:nowrap}
+.price small{font-family:var(--sans);font-size:.8rem;color:var(--muted)}
+.room .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:10px}
+.room.soldout{opacity:.55}
+.strip-ctrl{display:flex;gap:8px}
+.strip-ctrl button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);font-size:1.1rem}
+.strip-ctrl button:hover{border-color:var(--gold);color:var(--plum)}
+
+/* dining */
+.dine-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.outlet{border:1px solid rgba(232,211,162,.22);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(160deg,rgba(67,35,77,.55),rgba(28,15,34,.2))}
+.outlet .ph{aspect-ratio:3/2}
+.outlet .ph img{transition:transform 1.4s}
+.outlet:hover .ph img{transform:scale(1.05)}
+.outlet .body{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.outlet .hours{color:var(--gold2);font-size:.95rem}
+.outlet ul{list-style:none;color:#cfc4d2;font-size:.95rem}
+.outlet ul li{padding:5px 0;border-bottom:1px dashed rgba(232,211,162,.15)}
+@media (max-width:900px){.dine-grid{grid-template-columns:1fr}}
+
+/* wellness */
+.well{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.pool{border-radius:var(--r-lg);aspect-ratio:16/10;background:linear-gradient(160deg,#2b5a66,#5f9aa6 55%,#a9d0d3);position:relative;overflow:hidden;margin-top:28px}
+.pool svg{position:absolute;inset:0;width:100%;height:100%}
+.pool .rip{fill:none;stroke:rgba(255,255,255,.55);stroke-width:1;transform-origin:center;animation:rip 5s ease-out infinite}
+@keyframes rip{from{transform:scale(.2);opacity:.9}to{transform:scale(2.2);opacity:0}}
+.pool .lbl{position:absolute;left:22px;bottom:18px;color:#fff;font-family:var(--serif);font-size:1.5rem}
+.hours-list{list-style:none;margin-top:26px}
+.hours-list li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.treat{display:grid;gap:12px}
+.treat .t{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;border-radius:var(--r-md);background:var(--paper);border:1px solid var(--line);transition:border-color .2s}
+.treat .t:hover{border-color:var(--gold)}
+.treat .t h4{font-size:1.3rem}
+.treat .t p{font-size:.88rem;color:var(--muted)}
+.note{font-size:.82rem;color:var(--muted);margin-top:12px}
+@media (max-width:900px){.well{grid-template-columns:1fr}}
+
+/* events */
+.finder{display:grid;grid-template-columns:340px 1fr;gap:28px;margin-top:40px}
+.panel{background:var(--paper);border-radius:var(--r-lg);padding:26px;color:var(--ink);align-self:start;position:sticky;top:90px}
+.panel label{display:block;font-size:.85rem;color:var(--muted);margin:16px 0 6px}
+.panel label:first-child{margin-top:0}
+.guests-out{font-family:var(--serif);font-size:2.6rem;color:var(--plum);line-height:1}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:.88rem;transition:all .2s;background:var(--paper)}
+.chip.on{background:var(--plum);border-color:var(--plum);color:var(--mist)}
+.vhero{border-radius:var(--r-lg);overflow:hidden;position:relative;aspect-ratio:16/8;margin-bottom:16px}
+.vhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.vhero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(28,15,34,.9))}
+.vhero .info{position:absolute;left:24px;right:24px;bottom:18px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.vhero h3{font-size:clamp(1.8rem,4vw,2.6rem)}
+.vhero .caps{display:flex;gap:16px;flex-wrap:wrap;font-size:.86rem;color:#d9cfdb}
+.vhero .caps b{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:500;color:var(--gold2)}
+.vhero small{position:absolute;top:12px;right:14px;z-index:2;font-size:.72rem;color:#d9cfdb;background:rgba(28,15,34,.6);padding:2px 8px;border-radius:999px}
+.venues{display:grid;gap:8px}
+.venue{display:grid;grid-template-columns:1.3fr 2fr auto;align-items:center;gap:16px;padding:12px 18px;border-radius:var(--r-md);background:rgba(250,248,251,.05);border:1px solid rgba(232,211,162,.16);text-align:left;color:var(--mist);transition:background .2s,border-color .2s,opacity .3s}
+.venue:hover,.venue.sel{background:rgba(200,163,90,.12);border-color:var(--gold)}
+.venue.off{opacity:.3}
+.venue h4{font-size:1.3rem}
+.venue small{color:#b9aebd}
+.cap-bar{height:7px;border-radius:9px;background:rgba(250,248,251,.1);overflow:hidden}
+.cap-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:9px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.venue .cap{font-family:var(--serif);font-size:1.35rem;min-width:70px;text-align:right}
+.nofit{color:var(--gold2);margin-bottom:12px;font-size:.95rem}
+@media (max-width:900px){.finder{grid-template-columns:1fr}.panel{position:static}.venue{grid-template-columns:1fr auto}.venue .cap-bar{grid-column:1/-1;order:3}.vhero{aspect-ratio:4/3}}
+
+/* weddings */
+.wed-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.wcard{border-radius:var(--r-lg);overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.wcard .ph{aspect-ratio:1/1}
+.wcard .ph img{transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.wcard:hover .ph img{transform:scale(1.06)}
+.wcard .mand{position:absolute;right:-30px;top:-30px;width:130px;opacity:.85;transition:transform 1.4s}
+.wcard:hover .mand{transform:rotate(45deg)}
+.wcard .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.wcard .body .btn{align-self:flex-start;margin-top:auto}
+.journey{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;counter-reset:j}
+.journey div{padding:20px 22px 0;border-top:1px solid var(--gold);position:relative}
+.journey div::before{counter-increment:j;content:counter(j);position:absolute;top:-15px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--night);display:grid;place-items:center;font-size:.85rem}
+.journey h4{font-size:1.3rem;margin-top:10px}
+.journey p{font-size:.92rem;color:var(--muted)}
+@media (max-width:900px){.wed-grid{grid-template-columns:1fr}.journey{grid-template-columns:1fr 1fr;row-gap:36px}}
+
+/* offers */
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:40px}
+.offer{border-radius:var(--r-lg);overflow:hidden;background:var(--plum);color:var(--mist);display:flex;flex-direction:column;min-height:420px;position:relative}
+.offer .ph{height:180px}
+.offer .body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.offer .p{font-family:var(--serif);font-size:1.9rem;color:var(--gold2);margin-top:auto}
+.offer .d{font-size:.85rem;color:#b9aebd}
+
+/* gallery */
+.gfilters{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 24px}
+.ggrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;grid-auto-flow:dense;gap:10px}
+.gitem{border-radius:var(--r-md);cursor:zoom-in;transition:opacity .4s,transform .4s}
+.gitem img{transition:transform 1.2s}
+.gitem:hover img{transform:scale(1.06)}
+.gitem.w{grid-column:span 2}.gitem.t{grid-row:span 2}
+.gitem span{position:absolute;left:10px;bottom:10px;background:rgba(28,15,34,.75);color:var(--mist);font-size:.78rem;padding:3px 10px;border-radius:999px;opacity:0;transition:opacity .3s}
+.gitem:hover span{opacity:1}
+@media (max-width:820px){.ggrid{grid-template-columns:1fr 1fr;grid-auto-rows:150px}}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:96;background:rgba(14,7,18,.96);display:none;align-items:center;justify-content:center;flex-direction:column;padding:60px 16px 20px}
+#lb.open{display:flex;animation:fadein .3s forwards}
+#lb img{max-width:100%;max-height:78vh;border-radius:var(--r-md);object-fit:contain;transition:opacity .3s}
+#lb .lbc{color:var(--gold2);font-family:var(--serif);font-size:1.25rem;margin-top:14px;text-align:center}
+#lb .lbn{color:#9d92a1;font-size:.85rem}
+#lb .nb{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:rgba(241,236,242,.1);color:#fff;font-size:1.6rem}
+#lb .nb:hover{background:rgba(200,163,90,.35)}
+#lb .prev{left:16px}#lb .next{right:16px}
+#lb .x{position:absolute;top:14px;right:16px;width:44px;height:44px;border-radius:50%;background:rgba(241,236,242,.1);color:#fff;font-size:1.4rem}
+
+/* explore */
+.explore{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.map{background:var(--night);border-radius:var(--r-lg);aspect-ratio:1/1;position:relative;overflow:hidden}
+.map svg{width:100%;height:100%}
+.pin{cursor:pointer}
+.pin circle.h{transition:r .3s}
+.pin:hover circle.h,.pin.on circle.h{r:6;fill:rgba(200,163,90,.3)}
+.places{list-style:none}
+.places li{display:flex;justify-content:space-between;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line);cursor:pointer;transition:padding .2s,color .2s}
+.places li:hover,.places li.on{padding-left:12px;color:var(--plum)}
+.places li span:last-child{color:var(--muted);white-space:nowrap}
+@media (max-width:900px){.explore{grid-template-columns:1fr}}
+
+/* reviews */
+.scores{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.score{text-align:center}
+.ring{width:130px;height:130px;margin:0 auto 12px;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:6}
+.ring .bg{stroke:rgba(232,211,162,.15)}
+.ring .fg{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:345;stroke-dashoffset:345;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:2rem;font-weight:500}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px;text-align:left}
+.quote{border:1px solid rgba(232,211,162,.22);border-radius:var(--r-lg);padding:26px}
+.quote p{font-family:var(--serif);font-size:1.3rem;line-height:1.35;font-style:italic}
+.quote small{display:block;margin-top:14px;color:#b9aebd}
+@media (max-width:860px){.scores{grid-template-columns:1fr 1fr}.quotes{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:820px;margin:40px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--serif);font-size:1.4rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);font-size:1.4rem;color:var(--gold);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin-top:10px;color:var(--muted)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact dl{display:grid;gap:18px;margin-top:26px}
+.contact dt{font-size:.85rem;color:#b9aebd}
+.contact dd{font-size:1.1rem}
+.form{display:grid;gap:12px}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font-size:.82rem;color:var(--muted)}
+.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:var(--r-sm);padding:11px 12px;background:var(--paper);width:100%}
+.field textarea{min-height:90px;resize:vertical}
+.dark .field label{color:#b9aebd}
+.dark .field input,.dark .field select,.dark .field textarea{background:rgba(250,248,251,.06);border-color:rgba(232,211,162,.25);color:var(--mist)}
+.dark .field select option{color:var(--ink)}
+@media (max-width:820px){.contact{grid-template-columns:1fr}.form .two{grid-template-columns:1fr}}
+
+footer{background:#12091a;color:#a99eae;padding:56px 0 110px;font-size:.9rem}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:var(--mist);font-family:var(--serif);font-size:1.3rem;margin-bottom:10px}
+footer ul{list-style:none;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--gold2)}
+@media (max-width:820px){footer .cols{grid-template-columns:1fr}}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.modal .scrim{position:absolute;inset:0;background:rgba(18,9,26,.7);backdrop-filter:blur(6px);animation:fadein .3s forwards;opacity:0}
+.modal .sheet{position:relative;background:var(--paper);border-radius:var(--r-lg);width:min(780px,100%);max-height:92svh;overflow:auto;padding:30px;animation:rise .45s cubic-bezier(.2,.8,.2,1)}
+.modal .sheet.wide{width:min(980px,100%);padding:0}
+@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.close{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:50%;background:var(--mist);font-size:1.3rem;z-index:3}
+.rd{display:grid;grid-template-columns:1.25fr 1fr}
+.rd .gal .ph{aspect-ratio:4/3}
+.rd .thumbs{display:flex;gap:8px;padding:10px}
+.rd .thumbs button{width:70px;height:52px;border-radius:8px;overflow:hidden;opacity:.55;transition:opacity .2s}
+.rd .thumbs button.on{opacity:1;outline:2px solid var(--gold)}
+.rd .thumbs img{width:100%;height:100%;object-fit:cover}
+.rd .info{padding:30px;display:flex;flex-direction:column;gap:12px}
+.rd .am{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;list-style:none;font-size:.9rem;color:var(--muted)}
+.rd .am li::before{content:"— ";color:var(--gold)}
+@media (max-width:820px){.rd{grid-template-columns:1fr}}
+.steps{display:flex;gap:6px;margin:14px 0 24px}
+.steps i{flex:1;height:3px;border-radius:3px;background:var(--line);transition:background .4s}
+.steps i.on{background:var(--gold)}
+.step{display:none}.step.on{display:block;animation:fadein .4s forwards}
+.pick{display:grid;gap:10px}
+.pick label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:var(--r-md);cursor:pointer;transition:border-color .2s,background .2s}
+.pick input{accent-color:var(--plum)}
+.pick label:has(input:checked){border-color:var(--gold);background:#fbf6ec}
+.pick .l{display:flex;gap:12px;align-items:center}
+.pick .th{width:72px;height:54px;border-radius:8px;flex:none}
+.sum{background:var(--mist);border-radius:var(--r-md);padding:18px;margin-top:18px;display:grid;gap:6px;font-size:.95rem}
+.sum div{display:flex;justify-content:space-between;gap:10px}
+.sum .tot{font-family:var(--serif);font-size:1.5rem;border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
+.navbtns{display:flex;justify-content:space-between;margin-top:24px;gap:10px}
+.check{width:90px;height:90px;margin:10px auto 18px}
+.check circle,.check path{fill:none;stroke:var(--ok);stroke-width:3;stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1s forwards}
+.check path{animation-delay:.5s}
+.err{color:var(--bad);font-size:.88rem;margin-top:8px;min-height:1em}
+
+/* concierge */
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--gold);color:var(--night);box-shadow:var(--shadow);display:grid;place-items:center;transition:transform .3s}
+.fab:hover{transform:scale(1.06)}
+.chat{position:fixed;right:18px;bottom:90px;z-index:70;width:min(360px,calc(100vw - 36px));background:var(--paper);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden;transform:translateY(20px) scale(.96);opacity:0;visibility:hidden;transition:all .35s cubic-bezier(.2,.8,.2,1);transform-origin:bottom right}
+.chat.open{transform:none;opacity:1;visibility:visible}
+.chat .top{background:var(--plum);color:var(--mist);padding:16px 18px}
+.chat .top b{font-family:var(--serif);font-size:1.3rem;font-weight:500}
+.chat .log{height:280px;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px;font-size:.92rem}
+.msg{max-width:85%;padding:9px 13px;border-radius:14px}
+.msg.bot{background:var(--mist);align-self:flex-start;border-bottom-left-radius:4px}
+.msg.me{background:var(--plum);color:var(--mist);align-self:flex-end;border-bottom-right-radius:4px}
+.chat .qs{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 14px}
+.chat .qs button{font-size:.8rem;padding:6px 11px;border:1px solid var(--line);border-radius:999px}
+.chat .qs button:hover{border-color:var(--gold)}
+.chat .wa{display:block;margin:0 14px 14px;text-align:center;font-size:.85rem}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,160px);background:var(--night);color:var(--mist);padding:13px 22px;border-radius:999px;z-index:97;transition:transform .45s cubic-bezier(.2,.8,.2,1);font-size:.95rem;box-shadow:var(--shadow);max-width:calc(100vw - 32px);text-align:center}
+.toast.on{transform:translate(-50%,0)}
+
+/* pitch tour */
+#tour{position:fixed;left:18px;bottom:18px;z-index:98;width:min(380px,calc(100vw - 36px));background:var(--night);color:var(--mist);border:1px solid var(--gold);border-radius:var(--r-lg);padding:22px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6);display:none}
+#tour.open{display:block;animation:rise .4s forwards}
+#tour .k{font-size:.8rem;color:var(--gold2)}
+#tour h4{font-size:1.5rem;margin:4px 0 8px}
+#tour p{font-size:.93rem;color:#d4c9d7}
+#tour .tb{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:10px}
+.spot{outline:3px solid var(--gold)!important;outline-offset:6px;border-radius:var(--r-lg);transition:outline-color .4s}
+
+/* staff portal */
+#portal{position:fixed;inset:0;z-index:90;background:#f5f2f6;display:none;grid-template-columns:240px 1fr}
+#portal.open{display:grid}
+.side{background:var(--night);color:var(--mist);padding:24px 16px;display:flex;flex-direction:column;gap:4px}
+.side .brand{margin-bottom:24px;padding:0 8px}
+.side button{text-align:left;padding:11px 14px;border-radius:10px;color:#cdbfd1;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.side button.on,.side button:hover{background:rgba(200,163,90,.15);color:var(--gold2)}
+.side .badge{background:var(--gold);color:var(--night);border-radius:999px;font-size:.72rem;padding:1px 8px}
+.side .spacer{flex:1}
+.pmain{overflow:auto;padding:30px}
+.pmain h2{font-size:2.2rem}
+.ptab{display:none}.ptab.on{display:block;animation:fadein .3s forwards}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0}
+.kpi{background:#fff;border-radius:var(--r-md);padding:18px;border:1px solid var(--line)}
+.kpi .v{font-family:var(--serif);font-size:2.2rem;color:var(--plum);line-height:1.1}
+.kpi .l{font-size:.85rem;color:var(--muted)}
+.card{background:#fff;border-radius:var(--r-md);padding:20px;border:1px solid var(--line);margin-bottom:18px;overflow:auto}
+.card h3{font-size:1.4rem;margin-bottom:12px}
+table.t{width:100%;border-collapse:collapse;font-size:.9rem;min-width:640px}
+table.t th{text-align:left;font-weight:500;color:var(--muted);padding:8px;border-bottom:1px solid var(--line)}
+table.t td{padding:10px 8px;border-bottom:1px solid #eee7ef;vertical-align:middle}
+table.t select,table.t input{border:1px solid var(--line);border-radius:6px;padding:5px 8px;background:#fff}
+.st{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.78rem;background:var(--mist)}
+.occ{display:flex;align-items:flex-end;gap:6px;height:150px;padding-top:10px}
+.occ div{flex:1;background:linear-gradient(180deg,var(--gold),var(--plum2));border-radius:6px 6px 2px 2px;position:relative;min-width:10px}
+.occ div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:.7rem;color:var(--muted)}
+.switch{position:relative;width:44px;height:24px;border-radius:999px;background:#d8cfda;transition:background .2s;display:inline-block;vertical-align:middle}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch.on{background:var(--ok)}.switch.on::after{transform:translateX(20px)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.calc .field input{font-size:1.05rem}
+.big{font-family:var(--serif);font-size:clamp(2.2rem,5vw,3.2rem);color:var(--plum);line-height:1.05}
+.inc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;font-size:.93rem}
+.inc li::before{content:"✓ ";color:var(--ok);font-weight:600}
+@media (max-width:900px){
+  #portal{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .side{flex-direction:row;overflow-x:auto;padding:10px;gap:6px}
+  .side .brand,.side .spacer{display:none}
+  .side button{white-space:nowrap;padding:9px 12px}
+  .pmain{padding:20px 16px}
+  .kpis{grid-template-columns:1fr 1fr}
+  .calc,.inc{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .hero h1 .ch{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div>
+    <img src="img/logo.png" alt="Royal Tulip" class="logo">
+    <div class="bar"></div>
+    <div class="lt" style="font-size:.9rem;letter-spacing:.5em;margin-top:14px">KATHMANDU</div>
+  </div>
+</div>
+
+<div class="concept" id="concept">Website concept prepared for Royal Tulip Kathmandu. Bookings and forms here are demonstrations.
+  <button id="startTour">Take the 2-minute tour</button><button id="openPortal2">Open staff portal</button>
+  <button class="x" aria-label="Hide this notice" id="hideConcept">×</button></div>
+
+<header class="nav" id="nav">
+  <div class="wrap bar">
+    <a href="#home" class="brand" aria-label="Royal Tulip Kathmandu home">
+      <img src="img/logo.png" alt="Royal Tulip" class="logo"><span class="kt">KATHMANDU</span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#stay" data-i="stay">Stay</a></li>
+      <li><a href="#dine" data-i="dine">Dine</a></li>
+      <li><a href="#wellness" data-i="well">Wellness</a></li>
+      <li><a href="#events" data-i="events">Events</a></li>
+      <li><a href="#weddings" data-i="wed">Weddings</a></li>
+      <li><a href="#offers" data-i="offers">Offers</a></li>
+      <li><a href="#gallery" data-i="gallery">Gallery</a></li>
+      <li><a href="#contact" data-i="contact">Contact</a></li>
+    </ul>
+    <div class="tools">
+      <select class="pill-select hide-m" id="lang" aria-label="Language"><option value="en">EN</option><option value="ne">नेपाली</option></select>
+      <select class="pill-select" id="cur" aria-label="Currency"><option>NPR</option><option>INR</option><option>USD</option></select>
+      <button class="btn btn-gold btn-sm hide-m" data-book data-i="book">Book a stay</button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home" aria-label="Welcome">
+  <div class="slides" id="slides"></div>
+  <canvas id="dust"></canvas>
+  <svg class="ridge" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#1c0f22" fill-opacity=".55" d="M0 70 L120 40 L190 55 L300 18 L360 36 L450 6 L520 30 L600 20 L700 44 L790 2 L860 28 L930 18 L1040 46 L1130 20 L1210 38 L1300 16 L1440 44 V90 H0Z"/><path fill="#1c0f22" d="M0 80 C240 64 480 88 720 74 C960 60 1200 84 1440 70 V90 H0Z"/></svg>
+  <div class="wrap copy">
+    <div>
+      <h1 id="heroTitle" data-text="Heritage of Lalitpur, hospitality fit for royalty"></h1>
+      <p class="sub" data-i="heroSub">Nepal's largest hotel, a short walk from Patan Durbar Square and ten minutes from Tribhuvan International Airport. 308 rooms and suites, ten event halls and a heated pool.</p>
+    </div>
+    <div class="slidenav"><div class="cap" id="slideCap"></div><div class="dots" id="dots"></div></div>
+  </div>
+</section>
+
+<div class="wrap bookbar">
+  <form id="quickBook" aria-label="Check availability">
+    <div class="bb-f"><label for="qIn">Check-in</label><input type="date" id="qIn" required></div>
+    <div class="bb-f"><label for="qOut">Check-out</label><input type="date" id="qOut" required></div>
+    <div class="bb-f"><label for="qAd">Adults</label><select id="qAd"><option>1</option><option selected>2</option><option>3</option></select></div>
+    <div class="bb-f"><label for="qCh">Children</label><select id="qCh"><option>0</option><option>1</option><option>2</option></select></div>
+    <button class="btn btn-gold" type="submit">Check availability</button>
+  </form>
+  <p class="bb-note"><span>Best rate when you book direct</span><span>Free Wi-Fi and parking</span><span>Check-in 2:00 PM · Check-out 12:00 PM</span></p>
+</div>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="facts">
+      <div class="fact"><div class="n" data-count="308">0</div><div class="t">rooms and suites, the most of any hotel in Nepal</div></div>
+      <div class="fact"><div class="n" data-count="10">0</div><div class="t">event halls named after Himalayan peaks</div></div>
+      <div class="fact"><div class="n" data-count="30000" data-suffix="+">0</div><div class="t">square feet of event space</div></div>
+      <div class="fact"><div class="n" data-count="600">0</div><div class="t">cars in dedicated parking</div></div>
+      <div class="fact"><div class="n" data-count="1" data-suffix=" km">0</div><div class="t">to Patan Durbar Square</div></div>
+    </div>
+    <div class="story" style="margin-top:100px">
+      <div>
+        <h2>A grand house on Ring Road, rooted in the city of artisans</h2>
+        <p class="lede">Lalitpur has been home to Nepal's metalworkers, woodcarvers and painters for centuries. Royal Tulip Kathmandu brings that craft into a modern five-star hotel: elegant rooms with valley and mountain views, an all-day café, a first-floor lounge, and the largest convention centre in the capital.</p>
+        <p class="lede">Whether you are here for a conference, a wedding or a few quiet days in the Kathmandu Valley, everything is under one roof.</p>
+        <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap"><button class="btn btn-dark" data-book>Book a stay</button><a class="btn btn-line" href="#events">Plan an event</a></div>
+      </div>
+      <div class="arch"><div class="ph" data-img="svBall" data-pol="HomeHero"></div><div class="ph small" data-img="reception"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="stay">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 data-i="roomsH">Rooms and suites</h2><p class="lede">Six room types, from 27 m² Deluxe rooms to the 192 m² Presidential Suite with whirlpool. Every room has 24-hour in-room dining, free Wi-Fi, blackout curtains and a rainfall shower.</p></div>
+      <div class="strip-ctrl"><button aria-label="Previous rooms" data-strip="-1">‹</button><button aria-label="Next rooms" data-strip="1">›</button></div>
+    </div>
+    <div class="room-strip" id="roomStrip"></div>
+  </div>
+</section>
+
+<section class="dark" id="dine">
+  <div class="wrap">
+    <h2>Dine and unwind</h2>
+    <p class="lede">Continental, Asian and Indian cooking all day, cocktails by evening, and in-room dining around the clock.</p>
+    <div class="dine-grid">
+      <article class="outlet">
+        <div class="ph" data-img="cafe" data-lb="dining"></div>
+        <div class="body"><h3>Lalitpur Café</h3><div class="hours">Daily, 6:30 AM to 10:30 PM</div>
+        <p>A sun-filled all-day restaurant and the home of breakfast, served 6:30 to 11:00 AM.</p>
+        <ul><li>Breakfast buffet</li><li>Salads, wraps and tandoori specialities</li><li>Regional Nepali and Indian mains</li></ul>
+        <button class="btn btn-line btn-sm" style="margin-top:auto;align-self:flex-start" data-table="Lalitpur Café">Reserve a table</button></div>
+      </article>
+      <article class="outlet">
+        <div class="ph" data-img="alpine" data-lb="dining"></div>
+        <div class="body"><h3>Alpine Lounge and Bar</h3><div class="hours">Daily, 4:00 PM to midnight</div>
+        <p>A first-floor lounge of natural wood and warm light, with live music on selected evenings.</p>
+        <ul><li>Signature cocktails</li><li>Curated wines and premium spirits</li><li>Global small plates</li></ul>
+        <button class="btn btn-line btn-sm" style="margin-top:auto;align-self:flex-start" data-table="Alpine Lounge and Bar">Reserve a table</button></div>
+      </article>
+      <article class="outlet">
+        <div class="ph" data-img="pastry" data-lb="dining"></div>
+        <div class="body"><h3>In-room dining</h3><div class="hours">24 hours</div>
+        <p>Asian, Indian and à la carte favourites delivered to your room, day or night.</p>
+        <ul><li>Breakfast in bed</li><li>Late-night comfort food</li><li>Kids' menu</li></ul>
+        <button class="btn btn-line btn-sm" style="margin-top:auto;align-self:flex-start" data-chatq="dining">Ask the concierge</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="wellness">
+  <div class="wrap well">
+    <div>
+      <h2>Wellness, above the city's rhythm</h2>
+      <p class="lede">A heated pool and an open-air pool, a sauna, a beauty salon, a fitness centre and a spa offering Ayurvedic and restorative treatments.</p>
+      <div class="pool" aria-hidden="true"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+        <ellipse class="rip" cx="120" cy="120" rx="40" ry="16"/><ellipse class="rip" cx="120" cy="120" rx="40" ry="16" style="animation-delay:1.6s"/><ellipse class="rip" cx="280" cy="170" rx="34" ry="13" style="animation-delay:.8s"/><ellipse class="rip" cx="280" cy="170" rx="34" ry="13" style="animation-delay:3s"/>
+        <path d="M0 40 Q100 30 200 42 T400 38" stroke="rgba(255,255,255,.35)" fill="none"/><path d="M0 210 Q100 200 200 212 T400 206" stroke="rgba(255,255,255,.25)" fill="none"/></svg>
+        <div class="lbl">Heated pool · open-air pool · children's pool</div></div>
+      <ul class="hours-list">
+        <li><span>Spa, sauna and salon</span><span>6:30 AM – 8:00 PM</span></li>
+        <li><span>Pools</span><span>6:30 AM – 8:00 PM</span></li>
+        <li><span>Fitness centre</span><span>6:00 AM – 10:30 PM</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-bottom:16px">Spa treatments</h3>
+      <div class="treat" id="treats"></div>
+      <p class="note">Treatment menu and prices to be confirmed by the spa team.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="events">
+  <div class="wrap">
+    <h2>Kathmandu's largest convention centre</h2>
+    <p class="lede">Ten venues across more than 30,000 sq ft, from the 79 m² Makalu boardroom to the pillarless 987 m² Sagarmatha Hall. Set your headcount and layout to see which rooms fit.</p>
+    <div class="finder">
+      <div class="panel">
+        <label for="gRange">Guests</label>
+        <div class="guests-out" id="gOut">200</div>
+        <input type="range" id="gRange" min="10" max="1700" step="10" value="200" aria-label="Number of guests">
+        <label>Layout</label>
+        <div class="chips" id="layoutChips"></div>
+        <label>Event type</label>
+        <div class="chips" id="typeChips"></div>
+        <button class="btn btn-gold" style="width:100%;margin-top:24px" id="rfpBtn">Request a proposal</button>
+        <p class="note">Capacities are estimated from floor area. The events team confirms final numbers.</p>
+      </div>
+      <div>
+        <div class="vhero" id="vhero"></div>
+        <div id="nofit"></div>
+        <div class="venues" id="venues"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="weddings">
+  <div class="wrap">
+    <h2>Weddings fit for royalty</h2>
+    <p class="lede">From intimate pre-wedding dinners to receptions for up to 1,700 guests, with parking for 600 cars and 308 rooms for family flying in.</p>
+    <div class="wed-grid" id="wedGrid"></div>
+    <div class="journey">
+      <div><h4>Pre-wedding dinner</h4><p>Private dining in a boardroom or lounge for close family.</p></div>
+      <div><h4>Mehendi and sangeet</h4><p>Colour, music and dance in Lhotse or Nuptse.</p></div>
+      <div><h4>Ceremony</h4><p>Mandap or traditional Nepali rites, decorated your way.</p></div>
+      <div><h4>Reception</h4><p>A grand banquet in Sagarmatha Hall.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="offers">
+  <div class="wrap">
+    <h2>Offers and packages</h2>
+    <p class="lede">Staycations, festival celebrations and stays that pair well with an event.</p>
+    <div class="offers" id="offerGrid"></div>
+  </div>
+</section>
+
+<section class="tint" id="gallery">
+  <div class="wrap">
+    <h2>Inside the hotel</h2>
+    <div class="gfilters chips" id="gFilters"></div>
+    <div class="ggrid" id="ggrid"></div>
+  </div>
+</section>
+
+<section id="explore">
+  <div class="wrap explore">
+    <div class="map" id="map"></div>
+    <div>
+      <h2>Explore the Kathmandu Valley</h2>
+      <p class="lede">Four UNESCO World Heritage monuments lie within seven kilometres. Tap a place to find it on the map.</p>
+      <ul class="places" id="places" style="margin-top:20px"></ul>
+      <button class="btn btn-dark" style="margin-top:24px" data-chatq="transfer">Arrange an airport transfer</button>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="reviews">
+  <div class="wrap" style="text-align:center">
+    <h2 style="margin:0 auto">What guests say</h2>
+    <p class="lede" style="margin:14px auto 0">Ratings across public review platforms.</p>
+    <div class="scores" id="scores"></div>
+    <div class="quotes">
+      <div class="quote"><p>“The event was perfectly organized, the food was absolutely delicious, and the rooms were spotless.”</p><small>Tripadvisor guest</small></div>
+      <div class="quote"><p>“Well-lit and spacious rooms, a wide selection of tasty food, and very kind staff.”</p><small>Tripadvisor guest</small></div>
+      <div class="quote"><p>“Their conference facilities are top notch too.”</p><small>Hotels.com verified guest</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 style="text-align:center">Good to know</h2>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<section class="dark" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Find us in Gwarko</h2>
+      <dl>
+        <div><dt>Address</dt><dd>South Pako, Mahadev Tole, House 5736, Gwarko, Lalitpur, Nepal</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+97715254300">+977 1 5254300</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@royaltulipkathmandugwarko.com">info@royaltulipkathmandugwarko.com</a></dd></div>
+        <div><dt>Getting here</dt><dd>About 10 minutes by car from Tribhuvan International Airport, on Ring Road.</dd></div>
+      </dl>
+      <a class="btn btn-line" style="margin-top:26px" href="https://maps.app.goo.gl/mddZsoxjeTjFD1R4A" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+    <form class="form" id="contactForm">
+      <h3>Send a message</h3>
+      <div class="two"><div class="field"><label for="cName">Name</label><input id="cName" required></div><div class="field"><label for="cEmail">Email</label><input id="cEmail" type="email" required></div></div>
+      <div class="field"><label for="cTopic">Topic</label><select id="cTopic"><option>Room booking</option><option>Event or conference</option><option>Wedding</option><option>Dining</option><option>Careers</option><option>Other</option></select></div>
+      <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" required></textarea></div>
+      <button class="btn btn-gold" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <div class="brand" style="margin-bottom:14px"><img src="img/logo.png" alt="Royal Tulip" class="logo"><span class="kt">KATHMANDU</span></div>
+      <p>Owned by The Massif Hotel Pvt. Ltd. and managed by Sarovar Hotels, part of Louvre Hotels Group. Sister hotel: Royal Tulip Shivapuri National Park, Budhanilkantha.</p>
+      <p style="margin-top:14px">Photography © Louvre Hotels Group, Sarovar Hotels and Royal Tulip Kathmandu, shown for this proposal. Royal Tulip is a trademark of Louvre Hotels Group. Website concept, not yet approved by the hotel or brand.</p>
+    </div>
+    <div><h4>Stay</h4><ul><li><a href="#stay">Rooms and suites</a></li><li><a href="#dine">Dining</a></li><li><a href="#wellness">Wellness</a></li><li><a href="#offers">Offers</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+    <div><h4>Hotel</h4><ul><li><a href="#events">Meetings and events</a></li><li><a href="#weddings">Weddings</a></li><li><a href="#faq">FAQ</a></li><li><button id="openPortal" class="link">Staff portal</button></li></ul></div>
+  </div>
+</footer>
+
+<div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+  <div class="scrim" data-close></div>
+  <div class="sheet">
+    <button class="close" data-close aria-label="Close">×</button>
+    <h3 id="bkTitle">Book your stay</h3>
+    <div class="steps" id="bkSteps"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="step" data-s="0">
+      <div class="form">
+        <div class="two"><div class="field"><label for="bIn">Check-in</label><input type="date" id="bIn"></div><div class="field"><label for="bOut">Check-out</label><input type="date" id="bOut"></div></div>
+        <div class="two"><div class="field"><label for="bAd">Adults</label><select id="bAd"><option>1</option><option selected>2</option><option>3</option></select></div><div class="field"><label for="bCh">Children</label><select id="bCh"><option>0</option><option>1</option><option>2</option></select></div></div>
+        <div class="field"><label for="bPromo">Promo code (optional)</label><input id="bPromo" placeholder="e.g. DIRECT10"></div>
+      </div>
+    </div>
+    <div class="step" data-s="1"><div class="pick" id="bkRooms"></div></div>
+    <div class="step" data-s="2"><div class="pick" id="bkExtras"></div></div>
+    <div class="step" data-s="3">
+      <div class="form">
+        <div class="two"><div class="field"><label for="gName">Full name</label><input id="gName" autocomplete="name"></div><div class="field"><label for="gEmail">Email</label><input id="gEmail" type="email" autocomplete="email"></div></div>
+        <div class="two"><div class="field"><label for="gPhone">Phone</label><input id="gPhone" type="tel" autocomplete="tel"></div><div class="field"><label for="gCountry">Country</label><select id="gCountry"><option>Nepal</option><option>India</option><option>China</option><option>United States</option><option>United Kingdom</option><option>Other</option></select></div></div>
+        <div class="field"><label for="gReq">Special requests</label><textarea id="gReq" placeholder="Arrival time, celebrations, dietary needs"></textarea></div>
+      </div>
+    </div>
+    <div class="step" data-s="4" id="bkReview"></div>
+    <div class="sum" id="bkSum"></div>
+    <div class="err" id="bkErr"></div>
+    <div class="navbtns"><button class="btn btn-line" id="bkBack">Back</button><button class="btn btn-gold" id="bkNext">Continue</button></div>
+  </div>
+</div>
+
+<div class="modal" id="gModal" role="dialog" aria-modal="true">
+  <div class="scrim" data-close></div>
+  <div class="sheet" id="gSheet"></div>
+</div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" id="lbX" aria-label="Close photos">×</button>
+  <button class="nb prev" id="lbP" aria-label="Previous photo">‹</button>
+  <img id="lbImg" alt="">
+  <div class="lbc" id="lbC"></div><div class="lbn" id="lbN"></div>
+  <button class="nb next" id="lbNx" aria-label="Next photo">›</button>
+</div>
+
+<button class="fab" id="fab" aria-label="Chat with the concierge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/></svg></button>
+<div class="chat" id="chat" aria-live="polite">
+  <div class="top"><b>Concierge</b><div style="font-size:.85rem;opacity:.8">Instant answers, or reach the front desk 24/7</div></div>
+  <div class="log" id="log"></div>
+  <div class="qs" id="qs"></div>
+  <a class="wa link" href="tel:+97715254300">Call the front desk: +977 1 5254300</a>
+</div>
+
+<div id="tour" role="dialog" aria-live="polite"><div class="k" id="tourK"></div><h4 id="tourH"></h4><p id="tourP"></p>
+  <div class="tb"><button class="btn btn-line btn-sm" id="tourBack">Back</button><button class="link" id="tourEnd">End tour</button><button class="btn btn-gold btn-sm" id="tourNext">Next</button></div></div>
+
+<div class="toast" id="toast"></div>
+
+<div id="portal" aria-label="Staff portal">
+  <aside class="side">
+    <div class="brand"><img src="img/logo.png" alt="Royal Tulip" class="logo"><span class="kt">STAFF</span></div>
+    <button data-pt="overview" class="on">Overview</button>
+    <button data-pt="res">Reservations <span class="badge" id="bdRes">0</span></button>
+    <button data-pt="rfp">Events and RFPs <span class="badge" id="bdRfp">0</span></button>
+    <button data-pt="tables">Dining and spa <span class="badge" id="bdTab">0</span></button>
+    <button data-pt="rates">Rooms and rates</button>
+    <button data-pt="offers">Offers</button>
+    <button data-pt="msgs">Messages <span class="badge" id="bdMsg">0</span></button>
+    <button data-pt="value">Value of direct booking</button>
+    <div class="spacer"></div>
+    <button id="resetDemo">Reset demo data</button>
+    <button id="closePortal">Back to website</button>
+  </aside>
+  <main class="pmain">
+    <div class="ptab on" data-pt="overview">
+      <h2>Good day, front office</h2>
+      <p class="lede">Demo data. Anything submitted on the website appears here instantly.</p>
+      <div class="kpis" id="kpis"></div>
+      <div class="card"><h3>Forecast occupancy, next 14 days</h3><div class="occ" id="occ"></div><div style="height:22px"></div></div>
+      <div class="card"><h3>Latest activity</h3><div id="activity"></div></div>
+    </div>
+    <div class="ptab" data-pt="res"><h2>Reservations</h2><div class="card" style="margin-top:20px"><table class="t" id="resT"></table></div></div>
+    <div class="ptab" data-pt="rfp"><h2>Events and RFPs</h2><div class="card" style="margin-top:20px"><table class="t" id="rfpT"></table></div></div>
+    <div class="ptab" data-pt="tables"><h2>Dining and spa bookings</h2><div class="card" style="margin-top:20px"><table class="t" id="tabT"></table></div></div>
+    <div class="ptab" data-pt="rates"><h2>Rooms and rates</h2><p class="lede">Change a rate or close a room type, and the website updates immediately.</p><div class="card" style="margin-top:20px"><table class="t" id="rateT"></table></div></div>
+    <div class="ptab" data-pt="offers"><h2>Offers</h2>
+      <div class="card" style="margin-top:20px"><h3>Publish a new offer</h3>
+        <form class="form" id="offerForm"><div class="two"><div class="field"><label for="oT">Title</label><input id="oT" required></div><div class="field"><label for="oP">Price (NPR, per couple)</label><input id="oP" type="number" min="0" required></div></div><div class="field"><label for="oD">Description</label><textarea id="oD" required></textarea></div><div class="field"><label for="oV">Valid until</label><input id="oV" type="date"></div><button class="btn btn-dark" type="submit">Publish offer</button></form>
+      </div>
+      <div class="card"><h3>Live offers</h3><table class="t" id="offT"></table></div>
+    </div>
+    <div class="ptab" data-pt="msgs"><h2>Messages</h2><div class="card" style="margin-top:20px"><table class="t" id="msgT"></table></div></div>
+    <div class="ptab" data-pt="value"><h2>What a direct website is worth</h2>
+      <p class="lede">Every room night sold through an online travel agency costs a commission. Enter your own figures to see what moving part of that demand to direct bookings, and capturing more event enquiries, could be worth in a year.</p>
+      <div class="calc" style="margin-top:22px">
+        <div class="card"><h3>Your figures</h3><div class="form">
+          <div class="two"><div class="field"><label for="vN">Room nights a month sold via OTAs</label><input id="vN" type="number" min="0" value="1500"></div><div class="field"><label for="vR">Average room rate (NPR)</label><input id="vR" type="number" min="0" value="12000"></div></div>
+          <div class="two"><div class="field"><label for="vC">OTA commission (%)</label><input id="vC" type="number" min="0" max="40" value="18"></div><div class="field"><label for="vS">Share moved to direct (%)</label><input id="vS" type="number" min="0" max="100" value="20"></div></div>
+          <div class="two"><div class="field"><label for="vE">Extra event enquiries a month</label><input id="vE" type="number" min="0" value="6"></div><div class="field"><label for="vW">Enquiries that convert (%)</label><input id="vW" type="number" min="0" max="100" value="20"></div></div>
+          <div class="field"><label for="vV">Average event value (NPR)</label><input id="vV" type="number" min="0" value="1200000"></div>
+        </div></div>
+        <div class="card"><h3>Estimated yearly impact</h3>
+          <p class="note" style="margin:0">Commission saved on direct room bookings</p><div class="big" id="vOut1"></div>
+          <p class="note">Revenue from additional events won</p><div class="big" id="vOut2"></div>
+          <p class="note">Combined</p><div class="big" id="vOut3" style="color:var(--ok)"></div>
+          <p class="note">Illustrative only, based on the figures entered. Not a forecast.</p>
+        </div>
+      </div>
+      <div class="card"><h3>What's included</h3><ul class="inc">
+        <li>Mobile-first site in English and Nepali</li><li>Direct booking flow with add-ons and promo codes</li>
+        <li>Venue finder for all 10 halls</li><li>Event and wedding proposal requests</li>
+        <li>Table and spa reservations</li><li>Offers you publish yourself</li>
+        <li>Staff portal for bookings, enquiries and rates</li><li>NPR, INR and USD pricing</li>
+        <li>Photo gallery with full-screen viewer</li><li>Concierge chat and FAQs</li>
+        <li>Search-engine structured data and fast loading</li><li>Hosting, backend and email notifications (next phase)</li>
+      </ul></div>
+    </div>
+  </main>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG')return;if(t.classList.contains('logo')){const f=document.createElement('span');f.className='wfb';f.textContent='Royal Tulip';t.replaceWith(f);return}t.classList.add('broken')},true);
+
+/* ---------- official photography ---------- */
+const LV='https://media.louvrehotels.com/image/royal-tulip-kathmandu/', SV='https://oextech.blr1.digitaloceanspaces.com/';
+const PH={
+ facade:['exterior/16256-185262-f90624296','The hotel at dusk'],
+ reception:['reception/16256-185262-f90624290','Reception'],
+ lobby:['lobby/16256-185262-f90624292','The lobby'],
+ lobby2:[SV+'API%20Uploads/large_172a60b8ca92a37403095599071ffcbb','Lobby lounge'],
+ lounge:['restaurant/16256-185262-f90624122','Lounge seating'],
+ r284:['guest-room/16256-185262-f90624284','Deluxe Double Room'],
+ r272:['guest-room/16256-185262-f90624272','Deluxe Twin Room'],
+ r286:['guest-room/16256-185262-f90624286','Deluxe Twin Room'],
+ r270:['guest-room/16256-185262-f90624270','Premium Room'],
+ r280:['guest-room/16256-185262-f90624280','Royal Club Room'],
+ r136:['guest-room/16256-185262-f90624136','Royal Tulip Suite, living room'],
+ r288:['guest-room/16256-185262-f90624288','Royal Tulip Suite, bedroom'],
+ room2:[SV+'API%20Uploads/large_0925b3613588fd1326adca0057f77a9b','Guest room'],
+ bath1:['guest-room-bath/16256-185262-f90624282','Guest bathroom'],
+ bath2:['guest-room-bath/16256-185262-f90624130','Suite bathroom'],
+ cafe:[SV+'OexTech/sarovarhotelss%40aicodepro.com/sarovarhotels/Lalitpur_Cafe%281%29_1ccede39.webp','Lalitpur Café'],
+ rest1:['restaurant/16256-185262-f90624134','Lalitpur Café'],
+ rest2:['restaurant/16256-185262-f90624140','Lalitpur Café'],
+ rest3:['restaurant/16256-185262-f90624144','Lalitpur Café'],
+ rest4:['restaurant/16256-185262-f90624298','Lalitpur Café'],
+ pastry:['food-and-drink/16256-185262-f90624112','Fresh bakes'],
+ alpine:[SV+'OexTech/sarovarhotelss%40aicodepro.com/sarovarhotels/Alpine_Lounge_%26_Bar_%282%29_90977c3f.webp','Alpine Lounge and Bar'],
+ bar1:['barlounge/16256-185262-f90624114','Alpine Lounge and Bar'],
+ bar2:['barlounge/16256-185262-f90624120','Alpine Lounge and Bar'],
+ buffet:['business-center/16256-185262-f90624156','Banquet buffet'],
+ ball1:['ballroom/16256-185262-f90624158','Ballroom, theatre set-up'],
+ foyer:['ballroom/16256-185262-f90624150','Ballroom foyer'],
+ ball2:['ballroom/16256-185262-f90624152','Ballroom, conference set-up'],
+ meet1:['meeting-room/16256-185262-f90624262','Meeting room'],
+ meet2:['meeting-room/16256-185262-f90624264','Boardroom set-up'],
+ ban1:['meeting-room/16256-185262-f90624276','Banquet set-up'],
+ ban2:['meeting-room/16256-185262-f90624278','Banquet with stage'],
+ svBall:[SV+'API%20Uploads/large_d6d7aa5c85d6ec623128166bf3d77a0b','Lobby and reception'],
+ svBanq:[SV+'OexTech/sarovarhotelss%40aicodepro.com/sarovarhotels/IMG_8564.webp','The grand ballroom, banquet set-up']
+};
+const FILES={"lobby2": "lobby2.jpg", "r288": "r288.jpg", "buffet": "buffet.jpg", "ball2": "ball2.jpg", "lounge": "lounge.jpg", "ban1": "ban1.jpg", "r270": "r270.jpg", "r286": "r286.jpg", "room2": "room2.jpg", "ball1": "ball1.jpg", "meet1": "meet1.jpg", "rest1": "rest1.jpg", "r136": "r136.jpg", "bath1": "bath1.jpg", "lobby": "lobby.jpg", "r284": "r284.jpg", "meet2": "meet2.jpg", "bath2": "bath2.jpg", "bar1": "bar1.jpg", "logo": "logo.png", "r272": "r272.jpg", "pastry": "pastry.jpg", "foyer": "foyer.jpg", "ban2": "ban2.jpg", "reception": "reception.jpg", "bar2": "bar2.jpg", "facade": "facade.jpg", "svBanq": "svBanq.webp", "r280": "r280.jpg", "cafe": "cafe.webp", "alpine": "alpine.webp", "rest4": "rest4.jpg", "rest3": "rest3.jpg", "svBall": "svBall.jpg", "rest2": "rest2.jpg"};
+const src=(k)=>'img/'+FILES[k];
+const cap=k=>PH[k][1];
+const img=(k,pol,cls='')=>`<img src="${src(k,pol)}" alt="${cap(k)}" loading="lazy" decoding="async" class="${cls}">`;
+function fillPh(){$$('[data-img]').forEach(el=>{if(el.querySelector('img'))return;el.insertAdjacentHTML('afterbegin',img(el.dataset.img,el.dataset.pol||'HomeHero'));if(el.dataset.lb){el.style.cursor='zoom-in';el.onclick=()=>openLB(GAL.filter(g=>g.c==='Dining').map(g=>g.k),GAL.filter(g=>g.c==='Dining').findIndex(g=>g.k===el.dataset.img))}})}
+
+/* ---------- data ---------- */
+const FX={NPR:136,INR:88,USD:1};
+const SYM={NPR:'NPR ',INR:'₹',USD:'$'};
+const DEFAULT_ROOMS=[
+ {id:'dlx',name:'Deluxe Double Room',m2:27,ft:291,bed:'1 double bed',guests:3,rate:95,open:true,img:['r284','bath1'],feats:['City or mountain view','Rainfall shower','Work desk','Minibar','Blackout curtains','Flat-screen TV']},
+ {id:'twin',name:'Deluxe Twin Room',m2:27,ft:291,bed:'2 single beds',guests:3,rate:95,open:true,img:['r272','r286','bath1'],feats:['Two single beds','Rainfall shower','Work desk','Minibar','Blackout curtains','Flat-screen TV']},
+ {id:'prem',name:'Premium Room',m2:31,ft:335,bed:'1 double bed',guests:3,rate:118,open:true,img:['r270','bath1'],feats:['Extra space','Mountain views available','Coffee and tea maker','Minibar','Rainfall shower','Work desk']},
+ {id:'club',name:'Royal Club Room',m2:54,ft:583,bed:'1 double bed',guests:3,rate:170,open:true,img:['r280','bath1'],feats:['Club lounge access','Sitting area','Bathrobes and slippers','Coffee and tea maker','Rainfall shower','Work desk']},
+ {id:'suite',name:'Royal Tulip Suite',m2:62,ft:670,bed:'1 double bed',guests:3,rate:245,open:true,img:['r136','r288','bath2'],feats:['Separate living room','Valley views','Premium bath amenities','Bathrobes and slippers','Coffee and tea maker','Work desk']},
+ {id:'pres',name:'Presidential Suite',m2:192,ft:2074,bed:'1 double bed',guests:3,rate:650,open:true,img:['r280','bath1'],feats:['192 m² residence','Private whirlpool','Living and dining spaces','Butler on request','Premium bath amenities','Club lounge access']}
+];
+const VENUES=[
+ {n:'Sagarmatha Hall',m2:987,note:'Pillarless grand ballroom',img:['svBanq','ban2','ball1']},
+ {n:'Lhotse',m2:476,note:'Banquet hall',img:['ban1','ban2']},
+ {n:'Nuptse',m2:393,note:'Banquet hall',img:['ban2','ball2']},
+ {n:'Gaurishankar',m2:247,note:'Function room',img:['ball2','foyer']},
+ {n:'Nilgiri',m2:119,note:'Meeting room',img:['meet1']},
+ {n:'Manaslu',m2:119,note:'Meeting room',img:['meet1']},
+ {n:'Langtang',m2:119,note:'Meeting room',img:['meet1']},
+ {n:'Kanchenjunga',m2:119,note:'Meeting room',img:['meet1']},
+ {n:'Makalu',m2:79,note:'Boardroom',img:['meet2']},
+ {n:'Dhaulagiri',m2:79,note:'Boardroom',img:['meet2']}
+];
+const LAYOUTS={Theatre:.58,Cocktail:.6,Banquet:.95,Classroom:1.4,'U-shape':3.2,Boardroom:3.6};
+const capOf=(v,l)=>{let c=Math.floor(v.m2/LAYOUTS[l]); if(l==='U-shape')c=Math.min(c,80); if(l==='Boardroom')c=Math.min(c,40); if(v.n==='Sagarmatha Hall'&&(l==='Theatre'||l==='Cocktail'))c=Math.min(c,1700); return c};
+const TYPES=['Conference','Wedding','Gala dinner','Exhibition','Corporate offsite','Social party'];
+const TREATS=[
+ {n:'Abhyanga',d:'Warm-oil Ayurvedic massage',min:60},
+ {n:'Himalayan herbal ritual',d:'Herbal compress and full-body massage',min:90},
+ {n:'Deep tissue',d:'Focused pressure for tired muscles',min:60},
+ {n:'Aromatherapy',d:'Essential oils, slow and restful',min:60},
+ {n:'Reflexology',d:'Pressure-point foot therapy',min:45},
+ {n:'Signature facial',d:'Cleanse, mask and massage',min:60}
+];
+const PLACES=[
+ {n:'Patan Durbar Square',k:'1 km',x:30,y:46,u:true},
+ {n:'Kathmandu University School of Management',k:'0.3 km',x:44,y:80},
+ {n:'Tribhuvan International Airport',k:'about 4 km',x:74,y:24},
+ {n:'Kathmandu Durbar Square',k:'4.9 km',x:18,y:14,u:true},
+ {n:'Pashupatinath Temple',k:'5 km',x:62,y:12,u:true},
+ {n:'Boudhanath Stupa',k:'6.5 km',x:86,y:8,u:true}
+];
+const FAQ=[
+ ['What are check-in and check-out times?','Check-in is from 2:00 PM and check-out is by 12:00 PM.'],
+ ['How far is the airport?','Tribhuvan International Airport is about 4–5 km away, roughly 10 minutes by car.'],
+ ['Is parking available?','Yes. There is dedicated parking for up to 600 cars, with valet service.'],
+ ['Is breakfast included?','It depends on your rate. Breakfast is served at Lalitpur Café from 6:30 to 11:00 AM and can be added when you book.'],
+ ['Are pets allowed?','Pets are not allowed at the hotel.'],
+ ['Is Wi-Fi free?','Yes, Wi-Fi is free throughout the hotel.'],
+ ['Is the hotel smoke-free?','No. Smoking rooms and designated smoking areas are available; non-smoking rooms are the default.'],
+ ['Is the hotel accessible?','There is accessible parking, a step-free entrance, elevators and a wheelchair-accessible lobby bathroom.'],
+ ['How large can an event be?','Up to 1,700 guests across ten venues. Sagarmatha Hall alone is 987 m² and pillarless.']
+];
+const DEFAULT_OFFERS=[
+ {t:'Festival staycation',d:'One night for two with buffet breakfast, dinner at Lalitpur Café and pool access.',p:14800,v:'',img:'r284'},
+ {t:'Stay longer, save more',d:'Book three nights or more and save 15% on the room rate, with breakfast included.',p:null,v:'',img:'r288'},
+ {t:'Conference delegate rate',d:'Special room rates for guests attending events at the hotel. Ask the events team for your group code.',p:null,v:'',img:'ball2'}
+];
+const GAL=[
+ {k:'facade',c:'Hotel',s:'w'},{k:'lobby',c:'Hotel',s:'t'},{k:'svBall',c:'Hotel',s:'w'},{k:'reception',c:'Hotel'},{k:'lobby2',c:'Hotel'},{k:'lounge',c:'Hotel'},
+ {k:'r284',c:'Rooms',s:'w'},{k:'r288',c:'Rooms'},{k:'r136',c:'Rooms',s:'t'},{k:'r272',c:'Rooms'},{k:'r270',c:'Rooms'},{k:'r280',c:'Rooms'},{k:'r286',c:'Rooms'},{k:'bath2',c:'Rooms'},{k:'bath1',c:'Rooms'},{k:'room2',c:'Rooms'},
+ {k:'cafe',c:'Dining',s:'w'},{k:'alpine',c:'Dining',s:'t'},{k:'bar2',c:'Dining'},{k:'bar1',c:'Dining'},{k:'rest1',c:'Dining'},{k:'rest3',c:'Dining'},{k:'rest4',c:'Dining'},{k:'rest2',c:'Dining'},{k:'pastry',c:'Dining'},
+ {k:'svBanq',c:'Events',s:'w'},{k:'ban2',c:'Events',s:'t'},{k:'ball1',c:'Events'},{k:'ban1',c:'Events'},{k:'foyer',c:'Events'},{k:'ball2',c:'Events',s:'w'},{k:'meet1',c:'Events'},{k:'meet2',c:'Events'},{k:'buffet',c:'Events'}
+];
+
+/* ---------- state ---------- */
+const today=new Date();const iso=d=>{const x=new Date(d);x.setMinutes(x.getMinutes()-x.getTimezoneOffset());return x.toISOString().slice(0,10)};const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+function seed(){
+  const names=['Anjali Sharma','Rohan Mehta','Sujata Shrestha','Li Wei','Daniel Brooks','Prakash Thapa','Meera Iyer','Bikash Maharjan'];
+  const res=names.map((n,i)=>({ref:'RTK-'+(4100+i),name:n,room:DEFAULT_ROOMS[i%6].name,in:iso(addD(today,i%5)),nights:1+(i%3),total:DEFAULT_ROOMS[i%6].rate*(1+(i%3)),status:i%4===3?'Pending':'Confirmed',src:i%3?'Website':'Booking.com'}));
+  const rfp=[
+   {ref:'EVT-201',name:'Nepal Tourism Summit',type:'Conference',guests:900,date:iso(addD(today,40)),venue:'Sagarmatha Hall',stage:'Proposal sent',contact:'events@example.org'},
+   {ref:'EVT-202',name:'Shrestha–Joshi wedding',type:'Wedding',guests:650,date:iso(addD(today,75)),venue:'Lhotse',stage:'Tentative',contact:'family@example.com'},
+   {ref:'EVT-203',name:'Bank board meeting',type:'Conference',guests:18,date:iso(addD(today,9)),venue:'Makalu',stage:'Confirmed',contact:'pa@example.com'}];
+  const tabs=[{ref:'TB-31',name:'Kiran Rai',what:'Lalitpur Café',when:iso(today)+' 19:30',guests:4,status:'Confirmed'},{ref:'SP-12',name:'Sarah Klein',what:'Spa: Abhyanga',when:iso(addD(today,1))+' 11:00',guests:1,status:'Pending'}];
+  return {v:2,rooms:JSON.parse(JSON.stringify(DEFAULT_ROOMS)),offers:JSON.parse(JSON.stringify(DEFAULT_OFFERS)),res,rfp,tabs,msgs:[],log:[]};
+}
+let S;
+try{S=JSON.parse(localStorage.getItem('rtk-demo2'))}catch(e){}
+if(!S||S.v!==2)S=seed();
+const save=()=>{try{localStorage.setItem('rtk-demo2',JSON.stringify(S))}catch(e){}};
+let cur='NPR';
+const money=usd=>{const v=Math.round(usd*FX[cur]);return SYM[cur]+v.toLocaleString(cur==='INR'?'en-IN':'en-US')};
+const npr=n=>'NPR '+Math.round(n).toLocaleString('en-IN');
+const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),3400)};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const logAct=t=>{S.log.unshift({t,at:new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})});S.log=S.log.slice(0,12);save();renderPortal()};
+
+/* ---------- loader + hero ---------- */
+const title=$('#heroTitle');
+function setTitle(text){const seg=w=>window.Intl&&Intl.Segmenter?[...new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(w)].map(s=>s.segment):[...w];const indic=/[\u0900-\u097F]/.test(text);title.innerHTML=text.split(' ').map(w=>'<span style="display:inline-block;white-space:nowrap">'+(indic?[w]:seg(w)).map(c=>`<span class="ch">${esc(c)}</span>`).join('')+'</span>').join(' ');
+  let k=0;title.querySelectorAll('.ch').forEach(c=>{c.style.transitionDelay=(k++*22)+'ms'})}
+setTitle(title.dataset.text);
+let started=false;const start=()=>{if(started)return;started=true;$('#loader').classList.add('done');title.classList.add('go');$('.hero').classList.add('ready');go(0)};
+addEventListener('load',()=>setTimeout(start,reduce?0:1300));
+setTimeout(start,3500);
+
+const SLIDES=['facade','svBall','svBanq','r284','alpine'];
+const SLCAP=['The hotel at dusk, Gwarko','Lobby and reception','The grand ballroom','A Deluxe Double Room','Alpine Lounge and Bar'];
+$('#slides').innerHTML=SLIDES.map((k,i)=>`<div class="slide"><img src="${src(k,'HomeHero')}" alt="${SLCAP[i]}" ${i?'loading="lazy"':'fetchpriority="high"'}></div>`).join('');
+$('#dots').innerHTML=SLIDES.map((_,i)=>`<button aria-label="Show photo ${i+1}"></button>`).join('');
+let si=0,stimer;
+function go(i){si=(i+SLIDES.length)%SLIDES.length;$$('.slide').forEach((s,j)=>s.classList.toggle('on',j===si));$$('#dots button').forEach((d,j)=>{d.classList.remove('on');if(j===si){void d.offsetWidth;d.classList.add('on')}});$('#slideCap').textContent=SLCAP[si];clearTimeout(stimer);if(!reduce)stimer=setTimeout(()=>go(si+1),6500)}
+$('#dots').onclick=e=>{const b=e.target.closest('button');if(b)go([...b.parentNode.children].indexOf(b))};
+
+/* ---------- nav ---------- */
+const nav=$('#nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+nav.classList.toggle('solid',scrollY>40);
+$('#burger').onclick=()=>{const o=$('#menu').classList.toggle('open');$('#burger').setAttribute('aria-expanded',o)};
+$$('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('open'));
+$('#hideConcept').onclick=()=>$('#concept').remove();
+
+/* ---------- gold dust ---------- */
+(function(){const c=$('#dust');if(reduce||!c)return;const x=c.getContext('2d');let W,H,P=[];
+ const rs=()=>{W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio;P=Array.from({length:Math.min(70,Math.floor(W/20))},()=>({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.4+.3)*devicePixelRatio,v:Math.random()*.25+.05,a:Math.random()*Math.PI*2}))};
+ rs();addEventListener('resize',rs);
+ (function f(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v*devicePixelRatio;p.a+=.01;p.x+=Math.sin(p.a)*.3;if(p.y<0){p.y=H;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(232,211,162,${.3+Math.sin(p.a*2)*.2})`;x.fill()});requestAnimationFrame(f)})();
+})();
+
+/* ---------- counters ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);
+  if(el.dataset.count){const end=+el.dataset.count,suf=el.dataset.suffix||'';const t0=performance.now(),d=reduce?1:1600;(function f(t){const p=Math.min(1,(t-t0)/d),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString()+suf;if(p<1)requestAnimationFrame(f)})(t0)}
+  if(el.classList.contains('fg'))el.style.strokeDashoffset=el.dataset.off}),{threshold:.3});
+$$('[data-count]').forEach(e=>io.observe(e));
+
+/* ---------- lightbox ---------- */
+let LB={list:[],i:0};
+function openLB(list,i){LB={list,i:Math.max(0,i)};$('#lb').classList.add('open');document.body.style.overflow='hidden';showLB()}
+function showLB(){const k=LB.list[LB.i];$('#lbImg').classList.remove('broken');$('#lbImg').src=src(k,'HomeHero');$('#lbImg').alt=cap(k);$('#lbC').textContent=cap(k);$('#lbN').textContent=(LB.i+1)+' of '+LB.list.length;const multi=LB.list.length>1;$('#lbP').style.display=$('#lbNx').style.display=multi?'':'none'}
+const lbStep=d=>{LB.i=(LB.i+d+LB.list.length)%LB.list.length;showLB()};
+$('#lbP').onclick=()=>lbStep(-1);$('#lbNx').onclick=()=>lbStep(1);
+const closeLB=()=>{$('#lb').classList.remove('open');if(!$$('.modal.open').length&&!$('#portal').classList.contains('open'))document.body.style.overflow=''};
+$('#lbX').onclick=closeLB;$('#lb').onclick=e=>{if(e.target.id==='lb')closeLB()};
+let tx=0;$('#lb').addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});$('#lb').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)lbStep(d<0?1:-1)});
+
+/* ---------- rooms ---------- */
+function renderRooms(){
+  $('#roomStrip').innerHTML=S.rooms.map(r=>`<article class="room ${r.open?'':'soldout'}" data-room="${r.id}">
+   <div class="ph" data-roomgal="${r.id}">${r.img.map((k,j)=>img(k,'Card',j?'':'on')).join('')}<span class="tag">${r.m2} m² · ${r.ft} ft²</span>
+    ${r.img.length>1?`<div class="mdots">${r.img.map((_,j)=>`<button class="${j?'':'on'}" data-mdot="${j}" aria-label="Photo ${j+1}"></button>`).join('')}</div>`:''}</div>
+   <div class="body"><h3>${esc(r.name)}</h3>
+    <div class="meta"><span>${r.bed}</span><span>Up to ${r.guests} adults</span></div>
+    <ul style="list-style:none;color:var(--muted);font-size:.92rem">${r.feats.slice(0,3).map(f=>`<li>— ${f}</li>`).join('')}</ul>
+    <div class="row"><div class="price">${r.open?money(r.rate)+' <small>/ night</small>':'Sold out'}</div>
+    <div style="display:flex;gap:6px"><button class="btn btn-line btn-sm" data-roomview="${r.id}">Details</button><button class="btn btn-dark btn-sm" ${r.open?'':'disabled'} data-bookroom="${r.id}">${r.open?'Book':'Unavailable'}</button></div></div></div></article>`).join('');
+}
+$('#roomStrip').addEventListener('click',e=>{const d=e.target.closest('[data-mdot]');if(d){e.stopPropagation();const ph=d.closest('.ph');const j=+d.dataset.mdot;ph.querySelectorAll('img').forEach((im,k)=>im.classList.toggle('on',k===j));ph.querySelectorAll('[data-mdot]').forEach((b,k)=>b.classList.toggle('on',k===j));return}
+  const g=e.target.closest('[data-roomgal]');if(g){const r=S.rooms.find(x=>x.id===g.dataset.roomgal);const on=[...g.querySelectorAll('img')].findIndex(i=>i.classList.contains('on'));openLB(r.img,on)}});
+let autoRoom=setInterval(()=>{if(reduce)return;$$('.room .ph').forEach(ph=>{const ims=ph.querySelectorAll('img');if(ims.length<2||ph.matches(':hover'))return;let j=[...ims].findIndex(i=>i.classList.contains('on'));j=(j+1)%ims.length;ims.forEach((im,k)=>im.classList.toggle('on',k===j));ph.querySelectorAll('[data-mdot]').forEach((b,k)=>b.classList.toggle('on',k===j))})},4200);
+$$('[data-strip]').forEach(b=>b.onclick=()=>$('#roomStrip').scrollBy({left:+b.dataset.strip*400,behavior:'smooth'}));
+function roomView(id){const r=S.rooms.find(x=>x.id===id);
+  gOpen(`<div class="rd"><div class="gal"><div class="ph" id="rdMain" style="cursor:zoom-in">${img(r.img[0],'HomeHero')}</div><div class="thumbs">${r.img.map((k,j)=>`<button class="${j?'':'on'}" data-th="${j}">${img(k,'Card')}</button>`).join('')}</div></div>
+   <div class="info"><h3>${esc(r.name)}</h3><div class="meta" style="color:var(--muted)">${r.m2} m² (${r.ft} ft²) · ${r.bed} · up to ${r.guests} adults</div>
+   <p>${{dlx:'A calm, well-proportioned room with a plush double bed, a work desk and a marble bathroom with rainfall shower.',twin:'Two single beds, ideal for friends, colleagues or family travelling together.',prem:'Four extra square metres, with the option of mountain views over the valley.',club:'Twice the space of a Deluxe room, with a sitting area and access to the Royal Club lounge.',suite:'A separate living room and bedroom, with valley views and a suite bathroom.',pres:'The hotel\'s finest residence: 192 m² of living, dining and sleeping space with a private whirlpool.'}[r.id]}</p>
+   <ul class="am">${r.feats.map(f=>`<li>${f}</li>`).join('')}<li>Free Wi-Fi</li><li>24-hour in-room dining</li></ul>
+   <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px"><div class="price">${r.open?money(r.rate)+' <small>/ night</small>':'Sold out'}</div><button class="btn btn-gold" ${r.open?'':'disabled'} data-bookroom="${r.id}">Book this room</button></div></div></div>`,null,true);
+  let cur=0;$('#gSheet').onclick=e=>{const t=e.target.closest('[data-th]');if(t){cur=+t.dataset.th;$('#rdMain').innerHTML=img(r.img[cur],'HomeHero');$$('[data-th]').forEach(b=>b.classList.toggle('on',b===t))}else if(e.target.closest('#rdMain'))openLB(r.img,cur)}}
+
+/* ---------- wellness ---------- */
+$('#treats').innerHTML=TREATS.map(t=>`<div class="t"><div><h4>${t.n}</h4><p>${t.d} · ${t.min} min</p></div><button class="btn btn-line btn-sm" data-spa="${esc(t.n)}">Book</button></div>`).join('');
+
+/* ---------- events ---------- */
+let layout='Theatre',etype='Conference',selVenue=0;
+$('#layoutChips').innerHTML=Object.keys(LAYOUTS).map(l=>`<button class="chip ${l===layout?'on':''}" data-l="${l}">${l}</button>`).join('');
+$('#typeChips').innerHTML=TYPES.map(l=>`<button class="chip ${l===etype?'on':''}" data-t="${l}">${l}</button>`).join('');
+$('#layoutChips').onclick=e=>{const b=e.target.closest('[data-l]');if(!b)return;layout=b.dataset.l;$$('#layoutChips .chip').forEach(c=>c.classList.toggle('on',c===b));renderVenues()};
+$('#typeChips').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;etype=b.dataset.t;$$('#typeChips .chip').forEach(c=>c.classList.toggle('on',c===b))};
+$('#gRange').oninput=e=>{$('#gOut').textContent=(+e.target.value).toLocaleString();renderVenues()};
+function renderVenues(){const g=+$('#gRange').value;const max=Math.max(...VENUES.map(v=>capOf(v,layout)));
+  const fits=VENUES.map((v,i)=>({v,i,c:capOf(v,layout)}));
+  const best=fits.filter(f=>f.c>=g).sort((a,b)=>a.c-b.c)[0];
+  if(best&&capOf(VENUES[selVenue],layout)<g)selVenue=best.i;
+  $('#nofit').innerHTML=best?'':'<p class="nofit">No single room fits that many in this layout. Try Theatre or Cocktail, or ask about combining halls.</p>';
+  $('#venues').innerHTML=fits.map(({v,i,c})=>`<button class="venue ${c<g?'off':''} ${i===selVenue?'sel':''}" data-v="${i}"><div><h4>${v.n}</h4><small>${v.note} · ${v.m2} m²</small></div><div class="cap-bar"><i style="width:${Math.round(c/max*100)}%"></i></div><div class="cap">${c.toLocaleString()}</div></button>`).join('');
+  renderVHero()}
+function renderVHero(){const v=VENUES[selVenue];
+  $('#vhero').innerHTML=`${img(v.img[0],'HomeHero')}<small>Photo of the hotel's ${/^(Meeting room|Boardroom)$/.test(v.note)?'meeting rooms':'event spaces'}</small><div class="info"><div><h3>${v.n}</h3><div style="color:#d9cfdb">${v.note} · ${v.m2} m² · ${Math.round(v.m2*10.764).toLocaleString()} ft²</div></div><div class="caps">${['Theatre','Banquet','Cocktail','Classroom'].map(l=>`<div><b>${capOf(v,l).toLocaleString()}</b>${l}</div>`).join('')}</div></div>`;
+  $('#vhero').onclick=()=>openLB(v.img,0);$('#vhero').style.cursor='zoom-in'}
+$('#venues').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;selVenue=+b.dataset.v;$$('.venue').forEach(x=>x.classList.toggle('sel',x===b));renderVHero()};
+
+/* ---------- weddings ---------- */
+function mandala(c1,c2){let s='';for(let i=0;i<12;i++)s+=`<ellipse cx="100" cy="52" rx="14" ry="40" transform="rotate(${i*30} 100 100)" fill="none" stroke="${c1}" stroke-width="1.6"/>`;for(let i=0;i<8;i++)s+=`<circle cx="100" cy="30" r="6" transform="rotate(${i*45} 100 100)" fill="${c2}"/>`;return `<svg class="mand" viewBox="0 0 200 200">${s}<circle cx="100" cy="100" r="22" fill="none" stroke="${c2}" stroke-width="2"/></svg>`}
+$('#wedGrid').innerHTML=[
+ ['Traditional Nepali','Rites, music and a feast for the whole community, with spaces for every ritual from swayambar to reception.','ban1',500],
+ ['Indian destination','Mehendi, sangeet, mandap and reception across several days, with room blocks for guests flying in from India.','ban2',700],
+ ['Intimate and modern','A ceremony and dinner for 40 to 150 guests in Gaurishankar or Nuptse, styled to your palette.','rest4',120]
+].map(([t,d,k,g])=>`<article class="wcard"><div class="ph">${img(k,'HomeHero')}${mandala('#e8d3a2','#c8a35a')}</div><div class="body"><h3>${t}</h3><p style="color:var(--muted);margin:10px 0 18px">${d}</p><button class="btn btn-dark btn-sm" data-wed="${g}">Plan this wedding</button></div></article>`).join('');
+
+/* ---------- offers ---------- */
+function renderOffers(){$('#offerGrid').innerHTML=S.offers.map(o=>`<article class="offer"><div class="ph">${o.img?img(o.img,'Card'):''}</div><div class="body"><h3>${esc(o.t)}</h3><p style="color:#cfc4d2">${esc(o.d)}</p>${o.v?`<div class="d">Valid until ${new Date(o.v).toLocaleDateString()}</div>`:''}<div class="p">${o.p?(cur==='NPR'?npr(o.p):money(o.p/FX.NPR)):'Ask for rates'}</div><button class="btn btn-gold btn-sm" style="align-self:flex-start" ${o.p?'data-book':'data-chatq="events"'}>${o.p?'Book this offer':'Enquire'}</button></div></article>`).join('')}
+
+/* ---------- gallery ---------- */
+let gcat='All';
+$('#gFilters').innerHTML=['All','Hotel','Rooms','Dining','Events'].map(c=>`<button class="chip ${c===gcat?'on':''}" data-gc="${c}">${c}</button>`).join('');
+function renderGal(){const list=GAL.filter(g=>gcat==='All'||g.c===gcat);
+  $('#ggrid').innerHTML=list.map((g,i)=>`<button class="ph gitem ${gcat==='All'?(g.s||''):(i%5===0?'w':'')}" data-gi="${i}" aria-label="Open photo: ${cap(g.k)}">${img(g.k,'Card')}<span>${cap(g.k)}</span></button>`).join('');
+  $('#ggrid').onclick=e=>{const b=e.target.closest('[data-gi]');if(b)openLB(list.map(g=>g.k),+b.dataset.gi)}}
+$('#gFilters').onclick=e=>{const b=e.target.closest('[data-gc]');if(!b)return;gcat=b.dataset.gc;$$('#gFilters .chip').forEach(c=>c.classList.toggle('on',c===b));renderGal()};
+
+/* ---------- map ---------- */
+function renderMap(){
+  const grid=Array.from({length:9},(_,i)=>`<path d="M${i*12.5} 0V100M0 ${i*12.5}H100" stroke="rgba(232,211,162,.06)" stroke-width=".3"/>`).join('');
+  $('#map').innerHTML=`<svg viewBox="0 0 100 100" role="img" aria-label="Map of nearby places">${grid}
+   <path d="M0 62 C20 58 30 70 50 66 C70 62 80 70 100 64" stroke="rgba(232,211,162,.25)" stroke-width="1.2" fill="none"/>
+   <path d="M8 0 C20 30 40 40 52 70 C58 86 70 92 80 100" stroke="#6e8fb3" stroke-opacity=".5" stroke-width=".9" fill="none"/>
+   <text x="62" y="70" fill="#b9aebd" font-size="2.6">Ring Road</text><text x="6" y="30" fill="#6e8fb3" font-size="2.4" transform="rotate(55 6 30)">Bagmati River</text>
+   ${PLACES.map(p=>`<line x1="54" y1="62" x2="${p.x}" y2="${p.y}" stroke="rgba(200,163,90,.25)" stroke-dasharray="1 1" stroke-width=".3"/>`).join('')}
+   <g><circle cx="54" cy="62" r="6" fill="rgba(200,163,90,.18)"><animate attributeName="r" values="4;9;4" dur="3s" repeatCount="indefinite"/></circle><circle cx="54" cy="62" r="2.6" fill="#c8a35a"/><text x="54" y="57" text-anchor="middle" fill="#e8d3a2" font-size="3.4" font-family="Cormorant Garamond">Royal Tulip</text></g>
+   ${PLACES.map((p,i)=>`<g class="pin" data-p="${i}"><circle class="h" cx="${p.x}" cy="${p.y}" r="4" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="1.7" fill="${p.u?'#e8d3a2':'#cdbfd1'}"/><text x="${p.x}" y="${p.y+5}" text-anchor="middle" fill="#cdbfd1" font-size="2.6">${p.n.split(' ').slice(0,2).join(' ')}</text></g>`).join('')}
+   <text x="3" y="97" fill="#6f6475" font-size="2.4">Not to scale</text></svg>`;
+  $('#places').innerHTML=PLACES.map((p,i)=>`<li data-p="${i}" tabindex="0"><span>${p.n}${p.u?' <small style="color:var(--gold)">UNESCO</small>':''}</span><span>${p.k}</span></li>`).join('');
+}
+const hl=i=>$$('[data-p]').forEach(x=>x.classList.toggle('on',x.dataset.p==i));
+['mouseover','click','focusin'].forEach(ev=>document.addEventListener(ev,e=>{const p=e.target.closest&&e.target.closest('[data-p]');if(p)hl(p.dataset.p)}));
+
+/* ---------- reviews ---------- */
+$('#scores').innerHTML=[['Google',4.4,5,'295 reviews'],['Louvre Hotels',4.5,5,'262 reviews'],['Trip.com',4.2,5,'Service 4.8'],['Tripadvisor',5.0,5,'Room rating']].map(([n,v,m,s])=>`<div class="score"><div class="ring"><svg viewBox="0 0 120 120" width="130" height="130"><circle class="bg" cx="60" cy="60" r="55"/><circle class="fg" cx="60" cy="60" r="55" data-off="${(345*(1-v/m)).toFixed(0)}"/></svg><b>${v.toFixed(1)}</b></div><div style="font-family:var(--serif);font-size:1.3rem">${n}</div><div style="color:#b9aebd;font-size:.88rem">${s}</div></div>`).join('');
+$$('.ring .fg').forEach(e=>io.observe(e));
+$('#faqList').innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* ---------- currency & language ---------- */
+$('#cur').onchange=e=>{cur=e.target.value;renderRooms();renderOffers();updSum();renderPortal()};
+const NE={stay:'बसाइ',dine:'भोजन',well:'स्वास्थ्य',events:'कार्यक्रम',wed:'विवाह',offers:'प्रस्ताव',gallery:'तस्बिर',contact:'सम्पर्क',book:'बुक गर्नुहोस्',roomsH:'कोठा र सुइटहरू',heroSub:'नेपालकै सबैभन्दा ठूलो होटल — पाटन दरबार स्क्वायरबाट केही मिनेट, त्रिभुवन अन्तर्राष्ट्रिय विमानस्थलबाट दस मिनेट। ३०८ कोठा, दस हल र तातो पौडी पोखरी।'};
+const EN={};$$('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
+$('#lang').onchange=e=>{const ne=e.target.value==='ne';$$('[data-i]').forEach(el=>el.textContent=(ne?NE:EN)[el.dataset.i]||EN[el.dataset.i]);setTitle(ne?'ललितपुरको सम्पदा, शाही आतिथ्य':title.dataset.text);requestAnimationFrame(()=>title.classList.add('go'));document.documentElement.lang=ne?'ne':'en'};
+
+/* ---------- modals ---------- */
+const openM=m=>{m.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>m.querySelector('input,select,.btn')?.focus({preventScroll:true}),60)};
+const closeM=m=>{m.classList.remove('open');if(!$('#portal').classList.contains('open'))document.body.style.overflow=''};
+$$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeM(m)}));
+addEventListener('keydown',e=>{if($('#lb').classList.contains('open')){if(e.key==='Escape')closeLB();if(e.key==='ArrowRight')lbStep(1);if(e.key==='ArrowLeft')lbStep(-1);return}if(e.key==='Escape')$$('.modal.open').forEach(closeM)});
+
+/* ---------- booking ---------- */
+const B={step:0,room:null,extras:{}};
+const EXTRAS=[{id:'bf',n:'Buffet breakfast',d:'Lalitpur Café, per adult per night',usd:10,per:'adultnight'},{id:'tr',n:'Airport transfer',d:'Private car from Tribhuvan Airport',usd:25,per:'once'},{id:'late',n:'Late check-out until 4 PM',d:'Subject to availability',usd:40,per:'once'},{id:'spa',n:'Spa ritual for two',d:'60-minute Abhyanga each',usd:120,per:'once'}];
+function nightsCalc(){const a=new Date($('#bIn').value),b=new Date($('#bOut').value);const n=Math.round((b-a)/864e5);return n>0?n:0}
+function total(){const n=nightsCalc()||1,ad=+$('#bAd').value;const r=S.rooms.find(x=>x.id===B.room);let t=r?r.rate*n:0;EXTRAS.forEach(x=>{if(B.extras[x.id])t+=x.per==='adultnight'?x.usd*ad*n:x.usd});const promo=$('#bPromo').value.trim().toUpperCase()==='DIRECT10';if(promo&&r)t-=r.rate*n*.1;return {t,n,promo}}
+function updSum(){if(!$('#bookModal').classList.contains('open'))return;const r=S.rooms.find(x=>x.id===B.room);const {t,n,promo}=total();const nn=nightsCalc();
+  $('#bkSum').innerHTML=`<div><span>${$('#bIn').value||'—'} to ${$('#bOut').value||'—'}</span><span>${nn} night${nn===1?'':'s'}</span></div>${r?`<div><span>${r.name}</span><span>${money(r.rate*n)}</span></div>`:''}${EXTRAS.filter(x=>B.extras[x.id]).map(x=>`<div><span>${x.n}</span><span>${money(x.per==='adultnight'?x.usd*+$('#bAd').value*n:x.usd)}</span></div>`).join('')}${promo&&r?`<div><span>Direct booking 10% off</span><span>−${money(r.rate*n*.1)}</span></div>`:''}<div class="tot"><span>Total</span><span>${money(t)}</span></div>`}
+function bkShow(){$$('#bookModal .step').forEach(s=>s.classList.toggle('on',+s.dataset.s===B.step));$$('#bkSteps i').forEach((s,i)=>s.classList.toggle('on',i<=B.step));$('#bkBack').style.visibility=B.step?'visible':'hidden';$('#bkNext').textContent=['See rooms','Continue','Continue','Review booking','Confirm booking'][B.step];$('#bkErr').textContent='';$('#bkSum').style.display='grid';
+  if(B.step===1)$('#bkRooms').innerHTML=S.rooms.filter(r=>r.open).map(r=>`<label><span class="l"><input type="radio" name="rm" value="${r.id}" ${B.room===r.id?'checked':''}><span class="ph th">${img(r.img[0],'Card')}</span><span><b style="font-weight:500">${r.name}</b><br><small style="color:var(--muted)">${r.m2} m² · ${r.bed}</small></span></span><span class="price" style="font-size:1.25rem">${money(r.rate)}</span></label>`).join('');
+  if(B.step===2)$('#bkExtras').innerHTML=EXTRAS.map(x=>`<label><span class="l"><input type="checkbox" value="${x.id}" ${B.extras[x.id]?'checked':''}><span><b style="font-weight:500">${x.n}</b><br><small style="color:var(--muted)">${x.d}</small></span></span><span>${money(x.usd)}</span></label>`).join('');
+  if(B.step===4){const r=S.rooms.find(x=>x.id===B.room);$('#bkReview').innerHTML=`<p><b style="font-weight:500">${esc($('#gName').value)}</b>, ${esc($('#gEmail').value)}</p><p style="color:var(--muted)">${r.name} for ${$('#bAd').value} adult(s)${+$('#bCh').value?' and '+$('#bCh').value+' child(ren)':''}.</p><p class="note">On the live site, payment is taken securely on the next screen by the hotel's payment provider.</p>`}
+  updSum()}
+function openBooking(roomId){closeM($('#gModal'));$('#bIn').value=$('#qIn').value;$('#bOut').value=$('#qOut').value;$('#bAd').value=$('#qAd').value;$('#bCh').value=$('#qCh').value;B.step=roomId?1:0;B.room=roomId||null;B.extras={};B.done=false;openM($('#bookModal'));bkShow()}
+$('#bookModal').addEventListener('change',e=>{if(e.target.name==='rm')B.room=e.target.value;if(e.target.type==='checkbox')B.extras[e.target.value]=e.target.checked;updSum()});
+$('#bookModal').addEventListener('input',updSum);
+$('#bkBack').onclick=()=>{B.step=Math.max(0,B.step-1);bkShow()};
+$('#bkNext').onclick=()=>{const err=t=>{$('#bkErr').textContent=t};
+  if(B.done){closeM($('#bookModal'));return}
+  if(B.step===0&&!nightsCalc())return err('Choose a check-out date after your check-in date.');
+  if(B.step===1&&!B.room)return err('Select a room to continue.');
+  if(B.step===3){if(!$('#gName').value.trim())return err('Enter the guest name.');if(!/^\S+@\S+\.\S+$/.test($('#gEmail').value))return err('Enter a valid email so we can send your confirmation.')}
+  if(B.step===4){const r=S.rooms.find(x=>x.id===B.room);const ref='RTK-'+Math.floor(5000+Math.random()*4999);const {t,n}=total();
+    S.res.unshift({ref,name:$('#gName').value.trim(),room:r.name,in:$('#bIn').value,nights:n,total:Math.round(t),status:'Confirmed',src:'Website'});save();logAct(`New booking ${ref} — ${r.name}`);
+    $('#bkReview').innerHTML=`<svg class="check" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><path d="M30 52 L45 66 L72 38"/></svg><h3 style="text-align:center">You're booked</h3><p style="text-align:center;margin:10px auto;color:var(--muted)">Confirmation ${ref} has been sent to ${esc($('#gEmail').value)}. We look forward to welcoming you to Lalitpur.</p>`;
+    B.done=true;$$('#bkSteps i').forEach(s=>s.classList.add('on'));$('#bkBack').style.visibility='hidden';$('#bkNext').textContent='Done';$('#bkSum').style.display='none';toast('Booking confirmed: '+ref);return}
+  B.step++;bkShow()};
+$('#quickBook').onsubmit=e=>{e.preventDefault();openBooking()};
+
+/* ---------- forms ---------- */
+function gOpen(html,onSubmit,wide){$('#gSheet').className='sheet'+(wide?' wide':'');$('#gSheet').onclick=null;$('#gSheet').innerHTML='<button class="close" data-close aria-label="Close">×</button>'+html;openM($('#gModal'));const f=$('#gSheet form');if(f&&onSubmit)f.onsubmit=e=>{e.preventDefault();onSubmit(f)}}
+const fld=(id,l,t='text',extra='',req=true)=>`<div class="field"><label for="${id}">${l}</label><input id="${id}" type="${t}" ${extra} ${req?'required':''}></div>`;
+function tableForm(outlet){gOpen(`<h3>Reserve at ${esc(outlet)}</h3><form class="form" style="margin-top:18px"><div class="two">${fld('tN','Name')}${fld('tP','Phone','tel')}</div><div class="two">${fld('tD','Date','date',`min="${iso(today)}" value="${iso(today)}"`)}${fld('tT','Time','time','value="19:30"')}</div><div class="field"><label for="tG">Guests</label><select id="tG">${[1,2,3,4,5,6,8,10,12].map(n=>`<option ${n===2?'selected':''}>${n}</option>`).join('')}</select></div><button class="btn btn-gold">Reserve table</button></form>`,()=>{const ref='TB-'+Math.floor(100+Math.random()*899);S.tabs.unshift({ref,name:$('#tN').value,what:outlet,when:$('#tD').value+' '+$('#tT').value,guests:+$('#tG').value,status:'Pending'});save();logAct(`Table request ${ref} at ${outlet}`);closeM($('#gModal'));toast('Table requested. We will confirm by phone shortly.')})}
+function spaForm(t){gOpen(`<h3>Book ${esc(t)}</h3><form class="form" style="margin-top:18px">${fld('sN','Name')}<div class="two">${fld('sD','Date','date',`min="${iso(today)}" value="${iso(addD(today,1))}"`)}${fld('sT','Time','time','value="11:00"')}</div>${fld('sR','Room number (if staying)','text','placeholder="Optional"',false)}<button class="btn btn-gold">Request appointment</button></form>`,()=>{const ref='SP-'+Math.floor(100+Math.random()*899);S.tabs.unshift({ref,name:$('#sN').value,what:'Spa: '+t,when:$('#sD').value+' '+$('#sT').value,guests:1,status:'Pending'});save();logAct(`Spa request ${ref}: ${t}`);closeM($('#gModal'));toast('Spa request received. The spa team will confirm your time.')})}
+function rfpForm(pre={}){gOpen(`<h3>Request a proposal</h3><p class="note">The events team replies within one working day with availability, menus and a quote.</p><form class="form" style="margin-top:18px"><div class="two"><div class="field"><label for="rT">Event type</label><select id="rT">${TYPES.map(t=>`<option ${t===(pre.type||etype)?'selected':''}>${t}</option>`).join('')}</select></div>${fld('rD','Event date','date',`min="${iso(today)}"`)}</div><div class="two">${fld('rG','Guests','number',`min="1" value="${pre.guests||$('#gRange').value}"`)}<div class="field"><label for="rV">Preferred venue</label><select id="rV">${VENUES.map((x,i)=>`<option ${i===selVenue?'selected':''}>${x.n}</option>`).join('')}<option>Not sure yet</option></select></div></div><div class="field"><label>Also needed</label><div class="chips" id="rX">${['Guest rooms','Catering','AV and screens','Décor','Live music','Photography'].map(x=>`<button type="button" class="chip">${x}</button>`).join('')}</div></div><div class="two">${fld('rN','Your name')}${fld('rE','Email','email')}</div>${fld('rO','Organisation or family name')}<button class="btn btn-gold">Send request</button></form>`,()=>{const ref='EVT-'+Math.floor(300+Math.random()*699);const extras=$$('#rX .chip.on').map(c=>c.textContent).join(', ');S.rfp.unshift({ref,name:$('#rO').value,type:$('#rT').value,guests:+$('#rG').value,date:$('#rD').value,venue:$('#rV').value,stage:'New',contact:$('#rE').value,extras});save();logAct(`New RFP ${ref}: ${$('#rT').value}, ${$('#rG').value} guests`);closeM($('#gModal'));toast('Request sent. Reference '+ref)});
+  $('#rX').onclick=e=>{const c=e.target.closest('.chip');if(c)c.classList.toggle('on')}}
+$('#rfpBtn').onclick=()=>rfpForm();
+
+document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;
+  if(t.hasAttribute('data-book'))openBooking();
+  if(t.dataset.bookroom)openBooking(t.dataset.bookroom);
+  if(t.dataset.roomview)roomView(t.dataset.roomview);
+  if(t.dataset.table)tableForm(t.dataset.table);
+  if(t.dataset.spa)spaForm(t.dataset.spa);
+  if(t.dataset.wed)rfpForm({type:'Wedding',guests:+t.dataset.wed});
+  if(t.dataset.chatq){openChat();answer(t.dataset.chatq)}
+});
+
+$('#contactForm').onsubmit=e=>{e.preventDefault();S.msgs.unshift({name:$('#cName').value,email:$('#cEmail').value,topic:$('#cTopic').value,msg:$('#cMsg').value,at:new Date().toLocaleString()});save();logAct(`Message from ${$('#cName').value}: ${$('#cTopic').value}`);e.target.reset();toast('Message sent. The team usually replies within a few hours.')};
+
+/* ---------- concierge ---------- */
+const QA={
+ checkin:['Check-in and check-out','Check-in is from 2:00 PM and check-out is by 12:00 PM. You can add late check-out when you book.'],
+ airport:['Distance to airport','Tribhuvan International Airport is about 4–5 km away, around 10 minutes by car.'],
+ transfer:['Airport transfer','You can add a private airport transfer in step 3 of the booking, or call the front desk on +977 1 5254300.'],
+ parking:['Parking','Yes, there is parking for up to 600 cars, with valet service.'],
+ dining:['Dining hours','Lalitpur Café is open 6:30 AM to 10:30 PM, Alpine Lounge 4:00 PM to midnight, and in-room dining 24 hours.'],
+ pool:['Pool and gym','The heated and outdoor pools are open 6:30 AM to 8:00 PM. The gym is open 6:00 AM to 10:30 PM.'],
+ events:['Events and groups','We host up to 1,700 guests across ten venues. Use the venue finder in the Events section, or send a request for a proposal and the events team will reply within a working day.'],
+ pets:['Pets','Pets are not allowed at the hotel.']
+};
+function openChat(){$('#chat').classList.add('open');if(!$('#log').children.length)bot('Namaste. I can answer quick questions about your stay. Choose a topic below.')}
+const bot=t=>{const m=document.createElement('div');m.className='msg bot';m.textContent=t;$('#log').append(m);$('#log').scrollTop=1e5};
+const me=t=>{const m=document.createElement('div');m.className='msg me';m.textContent=t;$('#log').append(m)};
+function answer(k){const q=QA[k];if(!q)return;me(q[0]);setTimeout(()=>bot(q[1]),reduce?0:450)}
+$('#qs').innerHTML=Object.entries(QA).map(([k,v])=>`<button data-q="${k}">${v[0]}</button>`).join('');
+$('#qs').onclick=e=>{const b=e.target.closest('[data-q]');if(b)answer(b.dataset.q)};
+$('#fab').onclick=()=>{$('#chat').classList.contains('open')?$('#chat').classList.remove('open'):openChat()};
+
+/* ---------- pitch tour ---------- */
+const TOUR=[
+ {sel:'#home',h:'A first impression worthy of five stars',p:'The hotel\'s own photography, in a slow cinematic slideshow, with the booking bar always within reach. Guests can start a booking in the first second.'},
+ {sel:'.bookbar',h:'Direct booking, no commission',p:'A five-step booking flow with add-ons like breakfast, airport transfer and spa, plus promo codes. Every direct booking saves the commission an OTA would take.'},
+ {sel:'#stay',h:'Rooms that sell themselves',p:'All six room types with photo galleries, full details, and live rates in NPR, INR or USD. Tap Details on any room.'},
+ {sel:'#events',h:'The convention centre, self-serve',p:'Planners pick a headcount and layout and instantly see which of the ten halls fit, then send a proposal request straight to the sales team.'},
+ {sel:'#weddings',h:'Weddings, the biggest ticket',p:'Dedicated wedding journeys for Nepali, Indian destination and intimate weddings, each leading to an enquiry.'},
+ {sel:'#gallery',h:'Every space, beautifully shown',p:'A filterable gallery with a full-screen viewer that works with swipe and arrow keys.'},
+ {sel:'#portal',h:'And everything lands with your team',p:'Bookings, event enquiries, table and spa requests and messages arrive in the staff portal. Staff change rates, close rooms and publish offers without a developer.',portal:true}
+];
+let ti=-1;
+function tourShow(){$$('.spot').forEach(x=>x.classList.remove('spot'));const s=TOUR[ti];
+  $('#tourK').textContent=`Step ${ti+1} of ${TOUR.length}`;$('#tourH').textContent=s.h;$('#tourP').textContent=s.p;$('#tourBack').style.visibility=ti?'visible':'hidden';$('#tourNext').textContent=ti===TOUR.length-1?'Finish':'Next';
+  if(s.portal){showPortal();$$('.side button[data-pt]').forEach(b=>b.classList.toggle('on',b.dataset.pt==='overview'));$$('.ptab').forEach(p=>p.classList.toggle('on',p.dataset.pt==='overview'))}else{hidePortal();const el=$(s.sel);el.scrollIntoView({behavior:reduce?'auto':'smooth',block:s.sel==='.bookbar'?'center':'start'});if(s.sel!=='#home')el.classList.add('spot')}}
+$('#startTour').onclick=()=>{ti=0;$('#tour').classList.add('open');tourShow()};
+$('#tourNext').onclick=()=>{if(ti===TOUR.length-1)return endTour();ti++;tourShow()};
+$('#tourBack').onclick=()=>{ti=Math.max(0,ti-1);tourShow()};
+const endTour=()=>{$('#tour').classList.remove('open');$$('.spot').forEach(x=>x.classList.remove('spot'));ti=-1;toast('Explore freely: try booking a room or planning an event.')};
+$('#tourEnd').onclick=endTour;
+
+/* ---------- staff portal ---------- */
+const STAGES=['New','Proposal sent','Tentative','Confirmed','Lost'];
+const RSTAT=['Confirmed','Pending','Checked in','Cancelled'];
+const TSTAT=['Pending','Confirmed','Seated','Cancelled'];
+const sel=(arr,v,attr)=>`<select ${attr}>${arr.map(a=>`<option ${a===v?'selected':''}>${a}</option>`).join('')}</select>`;
+function renderPortal(){
+  const todayStr=iso(today);
+  const arrivals=S.res.filter(r=>r.in===todayStr&&r.status!=='Cancelled').length;
+  const openRfp=S.rfp.filter(r=>!['Confirmed','Lost'].includes(r.stage)).length;
+  const pipe=S.rfp.filter(r=>r.stage!=='Lost').reduce((a,r)=>a+r.guests,0);
+  const rev=S.res.filter(r=>r.status!=='Cancelled').reduce((a,r)=>a+r.total,0);
+  $('#kpis').innerHTML=[[arrivals,'Arrivals today'],[openRfp,'Open event enquiries'],[pipe.toLocaleString(),'Guests in event pipeline'],['NPR '+Math.round(rev*FX.NPR/1000).toLocaleString()+'k','Room revenue on the books']].map(([v,l])=>`<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  const occ=Array.from({length:14},(_,i)=>{const d=addD(today,i);return Math.max(30,Math.min(97,Math.round(58+18*Math.sin(i/2)+(d.getDay()===5||d.getDay()===6?12:0))))});
+  $('#occ').innerHTML=occ.map((o,i)=>`<div style="height:${o}%" title="${o}%"><span>${addD(today,i).getDate()}</span></div>`).join('');
+  $('#activity').innerHTML=S.log.length?S.log.map(l=>`<p style="padding:8px 0;border-bottom:1px solid #eee7ef;max-width:none"><span class="st">${l.at}</span> ${esc(l.t)}</p>`).join(''):'<p class="note">No activity yet. Make a booking or send an event request on the website to see it arrive here.</p>';
+  $('#resT').innerHTML=`<tr><th>Ref</th><th>Guest</th><th>Room</th><th>Arrival</th><th>Nights</th><th>Total</th><th>Source</th><th>Status</th></tr>`+S.res.map((r,i)=>`<tr><td>${r.ref}</td><td>${esc(r.name)}</td><td>${r.room}</td><td>${r.in}</td><td>${r.nights}</td><td>${npr(r.total*FX.NPR)}</td><td>${r.src}</td><td>${sel(RSTAT,r.status,`data-res="${i}"`)}</td></tr>`).join('');
+  $('#rfpT').innerHTML=`<tr><th>Ref</th><th>Client</th><th>Type</th><th>Date</th><th>Guests</th><th>Venue</th><th>Contact</th><th>Stage</th></tr>`+S.rfp.map((r,i)=>`<tr><td>${r.ref}</td><td>${esc(r.name)}${r.extras?`<br><small style="color:var(--muted)">${esc(r.extras)}</small>`:''}</td><td>${r.type}</td><td>${r.date||'TBC'}</td><td>${r.guests}</td><td>${esc(r.venue)}</td><td>${esc(r.contact)}</td><td>${sel(STAGES,r.stage,`data-rfp="${i}"`)}</td></tr>`).join('');
+  $('#tabT').innerHTML=`<tr><th>Ref</th><th>Guest</th><th>Outlet or treatment</th><th>When</th><th>Guests</th><th>Status</th></tr>`+S.tabs.map((r,i)=>`<tr><td>${r.ref}</td><td>${esc(r.name)}</td><td>${esc(r.what)}</td><td>${r.when}</td><td>${r.guests}</td><td>${sel(TSTAT,r.status,`data-tab="${i}"`)}</td></tr>`).join('');
+  $('#rateT').innerHTML=`<tr><th>Room type</th><th>Size</th><th>Rate (USD)</th><th>Shown in ${cur}</th><th>On sale</th></tr>`+S.rooms.map((r,i)=>`<tr><td>${r.name}</td><td>${r.m2} m²</td><td><input type="number" min="1" value="${r.rate}" data-rate="${i}" style="width:90px"></td><td>${money(r.rate)}</td><td><button class="switch ${r.open?'on':''}" data-open="${i}" aria-label="Toggle ${r.name} on sale" aria-pressed="${r.open}"></button></td></tr>`).join('');
+  $('#offT').innerHTML=`<tr><th>Title</th><th>Price</th><th>Valid until</th><th></th></tr>`+S.offers.map((o,i)=>`<tr><td>${esc(o.t)}</td><td>${o.p?npr(o.p):'On request'}</td><td>${o.v||'—'}</td><td><button class="link" data-deloff="${i}">Remove</button></td></tr>`).join('');
+  $('#msgT').innerHTML=S.msgs.length?`<tr><th>Received</th><th>From</th><th>Topic</th><th>Message</th></tr>`+S.msgs.map(m=>`<tr><td>${m.at}</td><td>${esc(m.name)}<br><small>${esc(m.email)}</small></td><td>${m.topic}</td><td>${esc(m.msg)}</td></tr>`).join(''):'<tr><td class="note">No messages yet. Send one from the Contact section.</td></tr>';
+  $('#bdRes').textContent=S.res.filter(r=>r.status==='Pending').length;
+  $('#bdRfp').textContent=S.rfp.filter(r=>r.stage==='New').length;
+  $('#bdTab').textContent=S.tabs.filter(r=>r.status==='Pending').length;
+  $('#bdMsg').textContent=S.msgs.length;
+  calc();
+}
+function calc(){const v=id=>Math.max(0,+$('#'+id).value||0);
+  const a=v('vN')*12*v('vR')*v('vC')/100*v('vS')/100, b=v('vE')*12*v('vW')/100*v('vV');
+  const f=n=>n>=1e7?'NPR '+(n/1e7).toFixed(2)+' crore':n>=1e5?'NPR '+(n/1e5).toFixed(1)+' lakh':npr(n);
+  $('#vOut1').textContent=f(a);$('#vOut2').textContent=f(b);$('#vOut3').textContent=f(a+b)}
+$$('.calc input').forEach(i=>i.oninput=calc);
+$('#portal').addEventListener('change',e=>{const t=e.target;
+  if(t.dataset.res){S.res[t.dataset.res].status=t.value;logAct(`${S.res[t.dataset.res].ref} marked ${t.value}`)}
+  if(t.dataset.rfp){S.rfp[t.dataset.rfp].stage=t.value;logAct(`${S.rfp[t.dataset.rfp].ref} moved to ${t.value}`)}
+  if(t.dataset.tab){S.tabs[t.dataset.tab].status=t.value;logAct(`${S.tabs[t.dataset.tab].ref} marked ${t.value}`)}
+  if(t.dataset.rate){const v=Math.max(1,+t.value||1);S.rooms[t.dataset.rate].rate=v;logAct(`${S.rooms[t.dataset.rate].name} rate set to $${v}`);renderRooms()}
+  save()});
+$('#portal').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.pt){$$('.side button[data-pt]').forEach(b=>b.classList.toggle('on',b===t));$$('.ptab').forEach(p=>p.classList.toggle('on',p.dataset.pt===t.dataset.pt));$('.pmain').scrollTop=0}
+  if(t.dataset.open){const r=S.rooms[t.dataset.open];r.open=!r.open;save();logAct(`${r.name} ${r.open?'opened for sale':'closed to sale'}`);renderRooms()}
+  if(t.dataset.deloff){const o=S.offers.splice(+t.dataset.deloff,1)[0];save();logAct(`Offer removed: ${o.t}`);renderOffers()}
+});
+$('#offerForm').onsubmit=e=>{e.preventDefault();S.offers.unshift({t:$('#oT').value,d:$('#oD').value,p:+$('#oP').value,v:$('#oV').value,img:'lobby'});save();logAct(`Offer published: ${$('#oT').value}`);renderOffers();e.target.reset();toast('Offer published on the website')};
+function showPortal(){renderPortal();$('#portal').classList.add('open');document.body.style.overflow='hidden'}
+function hidePortal(){$('#portal').classList.remove('open');if(!$$('.modal.open').length)document.body.style.overflow=''}
+$('#openPortal').onclick=showPortal;$('#openPortal2').onclick=showPortal;
+$('#closePortal').onclick=hidePortal;
+$('#resetDemo').onclick=()=>{S=seed();save();renderRooms();renderOffers();renderPortal();toast('Demo data reset')};
+
+/* ---------- init ---------- */
+$('#qIn').value=iso(addD(today,7));$('#qOut').value=iso(addD(today,9));$('#qIn').min=iso(today);
+$('#qIn').onchange=()=>{if($('#qOut').value<=$('#qIn').value)$('#qOut').value=iso(addD(new Date($('#qIn').value),1))};
+fillPh();renderRooms();renderVenues();renderOffers();renderGal();renderMap();renderPortal();
+})();
+</script>
+</body>
+</html>
