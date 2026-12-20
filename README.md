@@ -8,7 +8,11 @@ A front-end website concept for a hotel in Kathmandu, Nepal. This independent de
 
 Open `index.html` in a modern browser, or deploy the repository with GitHub Pages to view the static demo online.
 
-## 📸 Project Screenshots
+## 🌐 Live Demo
+
+[**View Royal Tulip Kathmandu Website →**](https://sushantdeo7-byte.github.io/royal-tulip-kathmandu/)
+
+## 📸 Project Showcase
 
 ### Homepage
 ![Homepage](screenshots/homepage.png)
@@ -22,7 +26,7 @@ Open `index.html` in a modern browser, or deploy the repository with GitHub Page
 ### Admin Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### Mobile Responsive Design
+### Mobile Experience
 ![Mobile](screenshots/mobile.jpg)
 
 ## Features
