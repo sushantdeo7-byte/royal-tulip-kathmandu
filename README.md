@@ -8,6 +8,23 @@ A front-end website concept for a hotel in Kathmandu, Nepal. This independent de
 
 Open `index.html` in a modern browser, or deploy the repository with GitHub Pages to view the static demo online.
 
+## 📸 Project Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Rooms & Accommodation
+![Rooms](screenshots/rooms.png)
+
+### Interactive Booking
+![Booking](screenshots/booking.png)
+
+### Admin Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Mobile Responsive Design
+![Mobile](screenshots/mobile.jpg)
+
 ## Features
 
 - Responsive hotel landing page and navigation
